@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2 Filters — цветокоррекция только в кадре CS2</title>
+<meta name="description" content="Нативное приложение для Windows: девять параметров цветокоррекции, живое превью и пресеты. Фильтры работают только внутри кадра Counter-Strike 2.">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CS2 Filters — цветокоррекция только в кадре CS2">
+<meta property="og:description" content="Девять параметров, живое превью «до/после» и пресеты. Рабочий стол, браузер и запись экрана остаются прежними.">
+<meta property="og:url" content="https://hej0n.github.io/cs2filters/">
+<meta property="og:image" content="https://hej0n.github.io/cs2filters/assets/ui.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="./" aria-label="CS2 Filters — на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="brand-name">CS2 Filters</span>
+    </a>
+    <nav class="nav" aria-label="Разделы страницы">
+      <a href="#how">Как работает</a>
+      <a href="#adjust">Настройки</a>
+      <a href="#updates">Обновления</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn-small" href="assets/CS2FiltersSetup.exe" download>Скачать</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Windows 10/11 · x64 · без .NET</p>
+      <h1>Цветокоррекция <span class="dim">только в кадре CS2.</span></h1>
+      <p class="lede">Девять параметров, живое превью «до/после» и готовые пресеты. Всё работает внутри процесса игры — рабочий стол, браузер и запись экрана остаются прежними.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
+          <span>Скачать установщик</span>
+          <span class="btn-meta">v1.1.0 · Windows x64</span>
+        </a>
+        <a class="btn btn-ghost" href="#how">Как это работает</a>
+      </div>
+      <p class="hero-fine">Установка в профиль пользователя. Права администратора не нужны.</p>
+    </div>
+
+    <figure class="shot">
+      <div class="shot-frame">
+        <img src="assets/ui.png" width="1250" height="875" alt="Окно CS2 Filters: превью до и после, полоса пресетов и панель коррекции из девяти параметров">
+      </div>
+      <figcaption>
+        <span>Реальный интерфейс программы</span>
+        <span class="mono">1000 × 700 DIP</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="how" class="section wrap">
+    <header class="section-head">
+      <p class="eyebrow">01 / Запуск</p>
+      <h2>От установки до фильтров — два действия.</h2>
+      <p class="section-lede">Программа сама передаёт Steam нужный параметр запуска. Вручную править свойства игры в библиотеке не нужно.</p>
+    </header>
+
+    <ol class="steps">
+      <li>
+        <span class="step-num mono">01</span>
+        <div>
+          <h3>Установи</h3>
+          <p>Установщик кладёт программу в профиль пользователя, создаёт ярлыки и запись в списке приложений. Без драйверов и служб.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-num mono">02</span>
+        <div>
+          <h3>Запусти CS2 из окна программы</h3>
+          <p>Кнопка «Запустить CS2» открывает игру через клиент Steam с параметром <code>-allow_third_party_software</code>. Хук подключается сам.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-num mono">03</span>
+        <div>
+          <h3>Настрой кадр</h3>
+          <p>Двигай ползунки и смотри результат на превью. Удачную настройку сохрани как пресет. F8 включает и выключает фильтры.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="adjust" class="section wrap split">
+    <div class="split-copy">
+      <p class="eyebrow">02 / Коррекция</p>
+      <h2>Девять параметров. Одно честное превью.</h2>
+      <p>Яркость, контраст, насыщенность, экспозиция, сочность, гамма, температура, оттенок и резкость применяются к каждому кадру игры в реальном времени. Превью показывает тот же кадр до и после — без примеров из чужих настроек.</p>
+
+      <dl class="param-list">
+        <div><dt>Яркость</dt><dd class="mono">−100…+100</dd></div>
+        <div><dt>Контраст</dt><dd class="mono">50…150 %</dd></div>
+        <div><dt>Насыщенность</dt><dd class="mono">0…200 %</dd></div>
+        <div><dt>Экспозиция</dt><dd class="mono">50…150 %</dd></div>
+        <div><dt>Сочность</dt><dd class="mono">0…100</dd></div>
+        <div><dt>Гамма</dt><dd class="mono">60…180 %</dd></div>
+        <div><dt>Температура</dt><dd class="mono">−100…+100</dd></div>
+        <div><dt>Оттенок</dt><dd class="mono">−100…+100</dd></div>
+        <div><dt>Резкость</dt><dd class="mono">0…100</dd></div>
+      </dl>
+    </div>
+
+    <aside class="spec-card" aria-label="Технические характеристики">
+      <p class="mono spec-title">Что внутри</p>
+      <ul>
+        <li><span>Обработка</span><strong>DXGI Present-hook</strong></li>
+        <li><span>Движок</span><strong>Direct3D 11</strong></li>
+        <li><span>Зависимости</span><strong>Нет</strong></li>
+        <li><span>Разрешение</span><strong>Любое</strong></li>
+        <li><span>Права</span><strong>Пользователь</strong></li>
+        <li><span>Горячая клавиша</span><strong class="mono">F8</strong></li>
+      </ul>
+      <p class="spec-note">Фильтр не читает и не изменяет память игры: он работает только на этапе вывода готового кадра.</p>
+    </aside>
+  </section>
+
+  <section class="section wrap truth">
+    <header class="section-head">
+      <p class="eyebrow">03 / Ограничения</p>
+      <h2>Что программа делает и чего не делает.</h2>
+      <p class="section-lede">Без обещаний обхода VAC и «незаметности для античита». Ниже — граница продукта.</p>
+    </header>
+
+    <div class="truth-list">
+      <article>
+        <h3>Меняет только кадр игры</h3>
+        <p>Рабочий стол, браузер, мессенджеры и запись экрана не затрагиваются. Это не оверлей и не драйвер видеокарты.</p>
+      </article>
+      <article>
+        <h3>Запускает CS2 вне Trusted Mode</h3>
+        <p>Для сторонних DLL нужен параметр запуска. Вне Trusted Mode античит работает иначе, и решение остаётся за пользователем.</p>
+      </article>
+      <article>
+        <h3>Не читает и не пишет память игры</h3>
+        <p>Программа не знает координат, не меняет логику и не даёт преимущества. Она обрабатывает только итоговое изображение кадра.</p>
+      </article>
+      <article>
+        <h3>Не прячется от системы</h3>
+        <p>Запуск программы виден в диспетчере задач, истории USB и системных журналах. CS2 Filters — инструмент, а не средство сокрытия.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="updates" class="section wrap updates">
+    <div class="updates-copy">
+      <p class="eyebrow">04 / Обновления</p>
+      <h2>Новая версия приходит в окно программы.</h2>
+      <p>При запуске CS2 Filters тихо проверяет канал обновлений. Если версия новее, в окне появляется плашка: скачивание, проверка SHA-256 и установка запускаются из программы. Настройки и пресеты остаются на месте.</p>
+
+      <div class="version-block">
+        <p class="mono version-label">Текущая версия</p>
+        <p class="version-number mono">1.1.0</p>
+        <p class="version-date">13 декабря 2026</p>
+      </div>
+    </div>
+
+    <div class="changelog">
+      <div class="changelog-head">
+        <span class="mono">1.1.0</span>
+        <span class="mono muted">13.12.2026</span>
+      </div>
+      <ul>
+        <li>Новый интерфейс: графит, один сигнальный оранжевый и плотная сетка без свечений.</li>
+        <li>Проверка обновлений при запуске и вручную, скачивание установщика и установка из окна.</li>
+        <li>Проверка SHA-256 перед запуском установщика.</li>
+        <li>Улучшены состояния подключения к игре и превью «до/после».</li>
+        <li>Исправлены мелкие ошибки сохранения пресетов и запуска.</li>
+      </ul>
+      <p class="hash mono">Канал: hej0n.github.io/cs2filters/updates.json</p>
+    </div>
+  </section>
+
+  <section id="faq" class="section wrap">
+    <header class="section-head">
+      <p class="eyebrow">05 / Вопросы</p>
+      <h2>Коротко о главном.</h2>
+    </header>
+
+    <div class="faq">
+      <details>
+        <summary>Это читы?</summary>
+        <p>Нет. Программа не читает и не изменяет память CS2, не показывает позиции игроков и не влияет на стрельбу. Она накладывает цветокоррекцию на готовый кадр средствами Direct3D.</p>
+      </details>
+      <details>
+        <summary>Нужны ли права администратора?</summary>
+        <p>Нет. Установка идёт в профиль пользователя: <code>%LOCALAPPDATA%\Programs\CS2Filters</code>. Настройки хранятся в <code>%APPDATA%\CS2Filters</code>.</p>
+      </details>
+      <details>
+        <summary>Зачем запускать CS2 через программу?</summary>
+        <p>CS2 блокирует сторонние DLL в Trusted Mode. Кнопка «Запустить CS2» передаёт Steam параметр <code>-allow_third_party_software</code>, поэтому подключать программу вручную к уже открытой игре не нужно. Если игра была открыта без фильтров, появится предложение перезапустить её.</p>
+      </details>
+      <details>
+        <summary>Работает ли это в полноэкранном режиме?</summary>
+        <p>Да. Фильтр применяется внутри процесса игры к итоговому кадру, поэтому отдельное окно и режим «в окне» не нужны.</p>
+      </details>
+      <details>
+        <summary>Что будет с настройками при обновлении?</summary>
+        <p>Настройки и пользовательские пресеты сохраняются в профиле. Установщик заменяет только файлы программы и перезапускает её.</p>
+      </details>
+      <details>
+        <summary>Какие сетевые запросы делает программа?</summary>
+        <p>Только проверку <code>updates.json</code> и скачивание установщика с сайта продукта. Телеметрии, аналитики и аккаунтов нет.</p>
+      </details>
+      <details>
+        <summary>Как удалить CS2 Filters?</summary>
+        <p>Через «Параметры → Приложения» или файл <code>Uninstall.exe</code> в папке установки. При удалении можно оставить настройки и пресеты или стереть их вместе с программой.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="download-band wrap">
+    <div>
+      <p class="eyebrow">Windows 10/11 · x64</p>
+      <h2>Поставь и проверь на своём кадре.</h2>
+      <p>Установщик v1.1.0. Без .NET, без драйверов, без прав администратора.</p>
+    </div>
+    <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
+      <span>Скачать CS2Filters</span>
+      <span class="btn-meta">Windows x64 · v1.1.0</span>
+    </a>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <div class="foot-top">
+    <a class="brand" href="./" aria-label="CS2 Filters — на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="brand-name">CS2 Filters</span>
+    </a>
+    <p class="mono muted">v1.1.0 · <a href="updates.json">updates.json</a></p>
+  </div>
+  <p class="fine">CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. Программа не обещает обход античита и преимущество в игре.</p>
+</footer>
+</body>
+</html>
