@@ -607,6 +607,11 @@ h3 {
   font-size: 13px;
 }
 
+.changelog-head.is-prev {
+  margin-top: 6px;
+  padding-top: 18px;
+}
+
 .changelog ul {
   margin: 0;
   padding: 0;
