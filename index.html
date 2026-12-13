@@ -45,7 +45,7 @@
       <div class="hero-actions">
         <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
           <span>Скачать установщик</span>
-          <span class="btn-meta">v1.1.1 · Windows x64</span>
+          <span class="btn-meta">v1.2.0 · Windows x64</span>
         </a>
         <a class="btn btn-ghost" href="#how">Как это работает</a>
       </div>
@@ -54,7 +54,7 @@
 
     <figure class="shot">
       <div class="shot-frame">
-        <img src="assets/ui.png" width="1250" height="875" alt="Окно CS2 Filters: превью до и после, полоса пресетов и панель коррекции из девяти параметров">
+        <img src="assets/ui.png" width="1250" height="875" alt="Окно CS2 Filters: рельс с пресетами, превью до и после и сетка из девяти параметров">
       </div>
       <figcaption>
         <span>Реальный интерфейс программы</span>
@@ -159,17 +159,27 @@
     <div class="updates-copy">
       <p class="eyebrow">04 / Обновления</p>
       <h2>Новая версия приходит в окно программы.</h2>
-      <p>При запуске CS2 Filters тихо проверяет канал обновлений. Если версия новее, в окне появляется плашка: скачивание, проверка SHA-256 и установка запускаются из программы. Настройки и пресеты остаются на месте.</p>
+      <p>При запуске CS2 Filters тихо проверяет канал обновлений. Если версия новее, внизу левого рельса появляется строка «Доступна версия»: скачивание, проверка SHA-256 и установка запускаются из программы. Настройки и пресеты остаются на месте.</p>
 
       <div class="version-block">
         <p class="mono version-label">Текущая версия</p>
-        <p class="version-number mono">1.1.1</p>
+        <p class="version-number mono">1.2.0</p>
         <p class="version-date">13 декабря 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head">
+        <span class="mono">1.2.0</span>
+        <span class="mono muted">13.12.2026</span>
+      </div>
+      <ul>
+        <li>Новый плоский интерфейс: рельс с пресетами и переключателями, крупное превью, сетка 3×3 и спокойные модальные окна.</li>
+        <li>IBM Plex Sans и IBM Plex Mono встроены в exe — единая типографика без установки шрифтов.</li>
+        <li>Подсказка о сравнении кадра, аккуратные состояния выключенных фильтров и обновлённый блок обновлений.</li>
+        <li>Установщик и автообновление сохраняют настройки и пресеты.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.1.1</span>
         <span class="mono muted">13.12.2026</span>
       </div>
@@ -208,7 +218,7 @@
       </details>
       <details>
         <summary>Зачем запускать CS2 через программу?</summary>
-        <p>CS2 блокирует сторонние DLL в Trusted Mode. Кнопка «Запустить CS2» передаёт Steam параметр <code>-allow_third_party_software</code>, поэтому подключать программу вручную к уже открытой игре не нужно. Если игра была открыта без фильтров, появится предложение перезапустить её.</p>
+        <p>CS2 блокирует сторонние DLL в Trusted Mode. Кнопка «Запустить CS2» передаёт Steam параметр <code>-allow_third_party_software</code>, поэтому подключать программу вручную к уже открытой игре не нужно. Если игра уже была открыта, нажми «Подключить»: после ошибки Trusted Mode кнопка сменится на «Перезапустить CS2».</p>
       </details>
       <details>
         <summary>Работает ли это в полноэкранном режиме?</summary>
@@ -233,11 +243,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2>Поставь и проверь на своём кадре.</h2>
-      <p>Установщик v1.1.1. Без .NET, без драйверов, без прав администратора.</p>
+      <p>Установщик v1.2.0. Без .NET, без драйверов, без прав администратора.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span>Скачать CS2Filters</span>
-      <span class="btn-meta">Windows x64 · v1.1.1</span>
+      <span class="btn-meta">Windows x64 · v1.2.0</span>
     </a>
   </section>
 </main>
@@ -250,7 +260,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.1.1 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.2.0 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine">CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. Программа не обещает обход античита и преимущество в игре.</p>
 </footer>
