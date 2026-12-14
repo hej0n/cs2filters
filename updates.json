@@ -2,6 +2,6 @@
   "url": "https://hej0n.github.io/cs2filters/assets/CS2FiltersSetup.exe",
   "notes": "Новый интерфейс: вкладки «Фильтры / Мемы», карточки эффектов и системные шрифты. «Эпилепсия» реально зажимает ЛКМ через SDL3, фото «деко» блуждают по экрану.",
   "version": "1.6.0",
-  "sha256": "36363D5359FDF83AC82EBEAA1FCBE060D2626CF099971B9A0EF2BC73C1020A96",
+  "sha256": "7F2A45F713B706FB976B8010BC780C47E62D6BF57F7CCBB6E320A616B1CD6879",
   "date": "2026-12-14"
 }
