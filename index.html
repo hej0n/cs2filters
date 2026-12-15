@@ -45,7 +45,7 @@
       <div class="hero-actions">
         <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
           <span>Скачать установщик</span>
-          <span class="btn-meta">v1.6.10 · Windows x64</span>
+          <span class="btn-meta">v1.6.11 · Windows x64</span>
         </a>
         <a class="btn btn-ghost" href="#how">Как это работает</a>
       </div>
@@ -163,13 +163,22 @@
 
       <div class="version-block">
         <p class="mono version-label">Текущая версия</p>
-        <p class="version-number mono">1.6.10</p>
+        <p class="version-number mono">1.6.11</p>
         <p class="version-date">16 декабря 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head">
+        <span class="mono">1.6.11</span>
+        <span class="mono muted">16.12.2026</span>
+      </div>
+      <ul>
+        <li>«Ковбой» переписан на слои состояния: подбор и перенос ствола больше не сбрасывают эффект. Убийство из другого огнестрельного оружия блокирует его до конца раунда; нож, гранаты и электрошокер не блокируют — раньше ножевой добив в конце раунда гасил эффект.</li>
+        <li>Покупка нового ствола (не дробовика) по-прежнему гасит эффект, но теперь запоминается сам купленный ствол: продажа или выброс возвращает «Ковбоя», даже если остался перенесённый из прошлого раунда ствол. Покупка дробовика не блокирует.</li>
+        <li>Смерть и статистика спектейта больше не ломают состояние: чужие оружие и счётчики игнорируются до нового раунда, а после возрождения эффект возвращается, когда в инвентаре только револьвер и дробовики.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.6.10</span>
         <span class="mono muted">16.12.2026</span>
       </div>
@@ -411,11 +420,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2>Поставь и проверь на своём кадре.</h2>
-      <p>Установщик v1.6.10. Без .NET, без драйверов, без прав администратора.</p>
+      <p>Установщик v1.6.11. Без .NET, без драйверов, без прав администратора.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span>Скачать CS2Filters</span>
-      <span class="btn-meta">Windows x64 · v1.6.10</span>
+      <span class="btn-meta">Windows x64 · v1.6.11</span>
     </a>
   </section>
 </main>
@@ -428,7 +437,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.6.10 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.6.11 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine">CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. Программа не обещает обход античита и преимущество в игре.</p>
 </footer>
