@@ -187,6 +187,51 @@ code {
   color: var(--text);
 }
 
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: none;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.lang-switch button {
+  appearance: none;
+  min-width: 34px;
+  min-height: 32px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--mute);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.lang-switch button:hover {
+  color: var(--text);
+}
+
+.lang-switch button[aria-pressed="true"] {
+  background: var(--surface-2);
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
 /* Buttons ----------------------------------------------------------------- */
 
 .btn {
@@ -507,7 +552,130 @@ h3 {
   line-height: 1.6;
 }
 
+/* Tabs: Effects & Kills --------------------------------------------------- */
+
+.tab-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.tab-feature.is-reverse {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+.tab-feature.is-reverse .tab-copy {
+  order: 2;
+}
+
+.tab-feature.is-reverse .tab-shot {
+  order: 1;
+}
+
+.tab-copy h3 {
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+
+.tab-copy > p {
+  color: var(--dim);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.tab-copy > p + p {
+  margin-top: 14px;
+}
+
+.tab-copy .tab-note {
+  margin-top: 24px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.check-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--dim);
+  font-size: 14.8px;
+  line-height: 1.62;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+
+.effect-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 48px;
+  margin: 48px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.effect-list div {
+  padding: 18px 0 20px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.effect-list dt {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.effect-list dd {
+  margin: 5px 0 0;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 /* Limits ------------------------------------------------------------------ */
+
+#fair-play .section-head {
+  margin-bottom: 28px;
+}
+
+.verdict {
+  margin: 0 0 40px;
+  padding: 18px 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  color: var(--dim);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.verdict strong {
+  color: var(--text);
+  font-weight: 600;
+}
 
 .truth-list {
   display: grid;
@@ -762,7 +930,7 @@ h3 {
     display: none;
   }
 
-  .head-inner .btn-small {
+  .head-actions {
     margin-left: auto;
   }
 
@@ -807,6 +975,17 @@ h3 {
     position: static;
   }
 
+  .tab-feature,
+  .tab-feature.is-reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .tab-feature.is-reverse .tab-copy,
+  .tab-feature.is-reverse .tab-shot {
+    order: 0;
+  }
+
   .truth-list {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
@@ -832,6 +1011,17 @@ h3 {
 
   .brand-name {
     font-size: 15px;
+  }
+
+  .head-actions {
+    gap: 8px;
+  }
+
+  .lang-switch button {
+    min-width: 30px;
+    min-height: 28px;
+    padding: 0 6px;
+    font-size: 10.5px;
   }
 
   .head-inner .btn-small {
@@ -886,6 +1076,26 @@ h3 {
 
   .param-list {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .effect-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-top: 36px;
+  }
+
+  .tab-copy h3 {
+    font-size: 20px;
+  }
+
+  .tab-copy .tab-note {
+    padding: 12px 14px;
+  }
+
+  .verdict {
+    margin-bottom: 28px;
+    padding: 16px 18px;
+    font-size: 15px;
   }
 
   .download-band {
