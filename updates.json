@@ -1,7 +1,8 @@
 {
   "url": "https://hej0n.github.io/cs2filters/assets/CS2FiltersSetup.exe",
-  "notes": "«Эпилепсия» больше не стреляет сама: убраны синтетические нажатия ЛКМ, отправка ввода в окно игры и подмена опроса мыши в модулях игры. Эффект только дёргает кадр и сильно трясёт прицел — каждые 30 мс в противоположные стороны, без выстрелов.",
-  "version": "1.6.24",
-  "sha256": "f4f6e23e8c4cf590ff073e09a3535bce253dae6ddff051dd46c3789ba0436ed1",
+  "notes": "Переключатель языка RU/EN в окне программы: при первом запуске язык берётся из Windows, выбор запоминается в settings.ini, переведены все вкладки, подсказки и диалоги. Обновлён интерфейс: сгруппированный рельс, крупное превью, понятный блок ползунков со сбросом. Скриншоты на сайте теперь на языке страницы.",
+  "notes_en": "RU/EN language switch in the app window: on first launch it follows Windows, the choice is saved in settings.ini, and all tabs, hints and dialogs are translated. Refreshed interface: grouped rail, larger preview, clearer slider bank with reset. Site screenshots now match the page language.",
+  "version": "1.7.0",
+  "sha256": "78fa527219673ea8d10439f72f41f0abfa0a066f69d9fc06a3f659ea1fb4a577",
   "date": "2026-12-16"
 }

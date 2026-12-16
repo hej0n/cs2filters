@@ -28,7 +28,7 @@
     navFaq: "FAQ",
     langAria: "Language",
     downloadShort: "Download",
-    heroEyebrow: "Windows 10/11 · x64 · no .NET",
+    heroSpec: "Windows 10/11 · x64 · no .NET",
     heroTitleLead: "Color correction",
     heroTitleDim: "only inside the CS2 frame.",
     heroLede: "Nine color parameters, a live before/after preview and ready-made presets. Color correction is applied only to the CS2 frame — your desktop, browser and recordings stay untouched. It is not a cheat: no memory access, no aimbot, no auto-fire.",
@@ -37,6 +37,7 @@
     heroFine: "Installs into your user profile. No administrator rights required.",
     figFiltersAlt: "CS2 Filters window, Filters tab: presets rail, before/after preview and nine color sliders",
     figFiltersCap: "Actual app interface — Filters tab",
+    barLive: "Live frame",
     howEyebrow: "01 / Launch",
     howTitle: "From install to a tuned frame in three steps.",
     howLede: "The app passes the required launch option to Steam automatically. There is no need to edit the game's properties manually.",
@@ -131,6 +132,12 @@
     updText: "On startup CS2 Filters quietly checks the update feed. If a newer version exists, a line appears at the bottom of the left rail: download, SHA-256 verification and installation are launched from the app. Settings and presets stay in place.",
     verLabel: "Current version",
     verDate: "December 16, 2026",
+    logOlder: "Older releases",
+    "cl-1.7.0": [
+      "RU/EN language switch in the title bar: on first launch the app follows the Windows display language, remembers an explicit choice in settings.ini and translates every tab, hint, dialog and update note.",
+      "Refreshed interface in the same graphite-and-orange language: grouped rail (presets, behavior, updates), larger preview, clearer slider bank with value hierarchy and one-click reset, instrument-style Effects and Kills modules with section headers.",
+      "Site screenshots now match the page language, and the Russian name of the Acid trip card is shortened to «Кислота» so it fits the card cleanly."
+    ],
     "cl-1.6.24": [
       "Epilepsy no longer fires by itself: synthetic left-click input, window-message injection and mouse-state overrides in game modules have been removed. The effect now only shakes the frame and strongly jerks the crosshair every 30 ms — without firing a shot."
     ],
@@ -313,7 +320,7 @@
     faq10Q: "How do I uninstall CS2 Filters?",
     faq10A: "Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings and presets or erase them along with the app.",
     bandTitle: "Install it and try it on your own frame.",
-    bandText: "Installer v1.6.24. No .NET, no drivers, no administrator rights.",
+    bandText: "Installer v1.7.0. No .NET, no drivers, no administrator rights.",
     bandBtn: "Download CS2 Filters",
     footerFine: "CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage."
   };
@@ -330,7 +337,7 @@
     navFaq: "Вопросы",
     langAria: "Язык",
     downloadShort: "Скачать",
-    heroEyebrow: "Windows 10/11 · x64 · без .NET",
+    heroSpec: "Windows 10/11 · x64 · без .NET",
     heroTitleLead: "Цветокоррекция",
     heroTitleDim: "только в кадре CS2.",
     heroLede: "Девять параметров цвета, живое превью «до/после» и готовые пресеты. Цветокоррекция применяется только к кадру CS2 — рабочий стол, браузер и запись экрана остаются прежними. Это не чит: без доступа к памяти игры, аимбота и автострельбы.",
@@ -339,6 +346,7 @@
     heroFine: "Установка в профиль пользователя. Права администратора не нужны.",
     figFiltersAlt: "Окно CS2 Filters, вкладка «Фильтры»: рельс с пресетами, превью «до/после» и девять ползунков цвета",
     figFiltersCap: "Реальный интерфейс программы — вкладка «Фильтры»",
+    barLive: "Живой кадр",
     howEyebrow: "01 / Запуск",
     howTitle: "От установки до настроенного кадра — три шага.",
     howLede: "Программа сама передаёт Steam нужный параметр запуска. Вручную править свойства игры в библиотеке не нужно.",
@@ -387,7 +395,7 @@
     eff2Text: "Размывает кадр, если долго не нажимать клавишу моргания.",
     eff3Name: "Стамина",
     eff3Text: "Полоска запаса сил; когда она пустеет, программа зажимает Shift — вы идёте шагом вместо бега.",
-    eff4Name: "Кислотный приход",
+    eff4Name: "Кислота",
     eff4Text: "Радужные переливы оттенка, пульсация насыщенности и хроматическая кайма; 3 уровня.",
     eff5Name: "Пьяная камера",
     eff5Text: "Крен кадра, покачивание и двоение; 3 уровня.",
@@ -433,6 +441,12 @@
     updText: "При запуске CS2 Filters тихо проверяет канал обновлений. Если версия новее, внизу левого рельса появляется строка «Доступна версия»: скачивание, проверка SHA-256 и установка запускаются из программы. Настройки и пресеты остаются на месте.",
     verLabel: "Текущая версия",
     verDate: "16 декабря 2026",
+    logOlder: "Прошлые версии",
+    "cl-1.7.0": [
+      "Переключатель языка RU/EN в титлбаре: при первом запуске программа следует языку Windows, запоминает выбор в settings.ini и переводит все вкладки, подсказки, диалоги и примечания к обновлениям.",
+      "Обновлённый интерфейс в том же графитово-оранжевом языке: сгруппированный рельс (пресеты, поведение, обновления), крупное превью, понятный блок ползунков с иерархией значений и сбросом в один клик, приборные модули «Эффекты» и «Килы» с заголовками разделов.",
+      "Скриншоты на сайте теперь совпадают с языком страницы, а русское название карточки Acid trip сокращено до «Кислота», чтобы аккуратно помещаться в карточке."
+    ],
     "cl-1.6.24": [
       "«Эпилепсия» больше не стреляет сама: убраны синтетические нажатия ЛКМ, отправка ввода в окно игры и подмена опроса мыши в модулях игры. Эффект только дёргает кадр и сильно трясёт прицел — каждые 30 мс в противоположные стороны, без выстрелов."
     ],
@@ -599,7 +613,7 @@
     faq2Q: "«Эпилепсия» всё ещё стреляет сама?",
     faq2A: "Нет. С версии 1.6.24 убраны синтетические нажатия ЛКМ, хуки ввода и отправка сообщений в окно игры. В матче «Эпилепсия» только дёргает кадр и сильно трясёт прицел — выстрелов нет.",
     faq3Q: "Что умеет вкладка «Эффекты»?",
-    faq3A: "На ней десять необязательных шуточных режимов: «Шизофрения» (случайные звуки и коты), «Моргание», «Стамина», «Кислотный приход», «Пьяная камера», «Пиксель-арт», «Эпилепсия», «Деменция», «Замедление» и «Ковбой». Они выключены по умолчанию, работают только в матче, у каждого есть собственные настройки, а F9 останавливает всё сразу. «Стамина» и «Эпилепсия» имитируют ввод (Shift или движение мыши) только чтобы усложнить игру игроку, а не помочь ему.",
+    faq3A: "На ней десять необязательных шуточных режимов: «Шизофрения» (случайные звуки и коты), «Моргание», «Стамина», «Кислота», «Пьяная камера», «Пиксель-арт», «Эпилепсия», «Деменция», «Замедление» и «Ковбой». Они выключены по умолчанию, работают только в матче, у каждого есть собственные настройки, а F9 останавливает всё сразу. «Стамина» и «Эпилепсия» имитируют ввод (Shift или движение мыши) только чтобы усложнить игру игроку, а не помочь ему.",
     faq4Q: "Нужны ли права администратора?",
     faq4A: "Нет. Установка идёт в профиль пользователя: <code>%LOCALAPPDATA%\\Programs\\CS2Filters</code>. Настройки хранятся в <code>%APPDATA%\\CS2Filters</code>.",
     faq5Q: "Зачем запускать CS2 через программу?",
@@ -615,7 +629,7 @@
     faq10Q: "Как удалить CS2 Filters?",
     faq10A: "Через «Параметры → Приложения» или файл <code>Uninstall.exe</code> в папке установки. При удалении можно оставить настройки и пресеты или стереть их вместе с программой.",
     bandTitle: "Поставь и проверь на своём кадре.",
-    bandText: "Установщик v1.6.24. Без .NET, без драйверов, без прав администратора.",
+    bandText: "Установщик v1.7.0. Без .NET, без драйверов, без прав администратора.",
     bandBtn: "Скачать CS2 Filters",
     footerFine: "CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. CS2 Filters не является читом и не обещает обход античита или преимущество в игре."
   };
@@ -675,6 +689,12 @@
       if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
         altNodes[k].setAttribute("alt", dict[altKey]);
       }
+    }
+
+    var shotNodes = document.querySelectorAll("[data-src-en]");
+    for (var s = 0; s < shotNodes.length; s++) {
+      var shotSrc = lang === "ru" ? shotNodes[s].getAttribute("data-src-ru") : shotNodes[s].getAttribute("data-src-en");
+      if (shotSrc) shotNodes[s].setAttribute("src", shotSrc);
     }
 
     var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");

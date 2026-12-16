@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CS2 Filters — color correction, joke effects and kill highlights for CS2</title>
 <meta name="description" content="A native Windows app for Counter-Strike 2: nine color parameters, live before/after preview, optional joke effects and kill flash/sounds via CS2 GSI. Not a cheat: no memory reading, no aimbot, no auto-fire.">
-<meta name="theme-color" content="#0B0C0E">
+<meta name="theme-color" content="#0A0B0E">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CS2 Filters — color correction, joke effects and kill highlights for CS2">
@@ -47,27 +47,37 @@
 
 <main id="main">
   <section class="hero wrap">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="heroEyebrow">Windows 10/11 · x64 · no .NET</span></p>
-      <h1><span data-i18n="heroTitleLead">Color correction</span> <span class="dim" data-i18n="heroTitleDim">only inside the CS2 frame.</span></h1>
-      <p class="lede" data-i18n="heroLede">Nine color parameters, a live before/after preview and ready-made presets. Color correction is applied only to the CS2 frame — your desktop, browser and recordings stay untouched. It is not a cheat: no memory access, no aimbot, no auto-fire.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
-          <span data-i18n="heroDownload">Download installer</span>
-          <span class="btn-meta">v1.6.24 · Windows x64</span>
-        </a>
-        <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
+    <div class="hero-top">
+      <div class="hero-copy">
+        <h1><span data-i18n="heroTitleLead">Color correction</span> <span class="dim" data-i18n="heroTitleDim">only inside the CS2 frame.</span></h1>
+        <p class="hero-spec mono"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="heroSpec">Windows 10/11 · x64 · no .NET</span></p>
       </div>
-      <p class="hero-fine" data-i18n="heroFine">Installs into your user profile. No administrator rights required.</p>
+      <div class="hero-side">
+        <p class="lede" data-i18n="heroLede">Nine color parameters, a live before/after preview and ready-made presets. Color correction is applied only to the CS2 frame — your desktop, browser and recordings stay untouched. It is not a cheat: no memory access, no aimbot, no auto-fire.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
+            <span data-i18n="heroDownload">Download installer</span>
+            <span class="btn-meta">v1.7.0 · Windows x64</span>
+          </a>
+          <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
+        </div>
+        <p class="hero-fine" data-i18n="heroFine">Installs into your user profile. No administrator rights required.</p>
+      </div>
     </div>
 
-    <figure class="shot">
+    <figure class="shot hero-shot">
+      <div class="frame-bar">
+        <span class="mono frame-id">CH 00</span>
+        <span class="mono" data-i18n="barLive">Live frame</span>
+        <span class="mono muted frame-spec"><span data-i18n="navFilters">Filters</span> · 1250 × 875 PX</span>
+      </div>
+      <div class="ruler" aria-hidden="true"></div>
       <div class="shot-frame">
-        <img src="assets/ui.png" width="1250" height="875" alt="CS2 Filters window, Filters tab: presets rail, before/after preview and nine color sliders" data-i18n-alt="figFiltersAlt">
+        <img src="assets/ui.png" data-src-en="assets/ui.png" data-src-ru="assets/ui-ru.png" width="1250" height="875" alt="CS2 Filters window, Filters tab: presets rail, before/after preview and nine color sliders" data-i18n-alt="figFiltersAlt">
       </div>
       <figcaption>
         <span data-i18n="figFiltersCap">Actual app interface — Filters tab</span>
-        <span class="mono">1000 × 700 DIP</span>
+        <span class="mono muted">1250 × 875</span>
       </figcaption>
     </figure>
   </section>
@@ -152,12 +162,18 @@
         <p class="tab-note" data-i18n="effectsP3">Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.</p>
       </div>
       <figure class="shot tab-shot">
+        <div class="frame-bar">
+          <span class="mono frame-id">CH 03</span>
+          <span class="mono" data-i18n="barLive">Live frame</span>
+          <span class="mono muted frame-spec"><span data-i18n="navEffects">Effects</span> · 1250 × 875 PX</span>
+        </div>
+        <div class="ruler" aria-hidden="true"></div>
         <div class="shot-frame">
-          <img src="assets/effects.png" width="1250" height="875" alt="CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings" data-i18n-alt="effectsAlt">
+          <img src="assets/effects.png" data-src-en="assets/effects.png" data-src-ru="assets/effects-ru.png" width="1250" height="875" alt="CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings" data-i18n-alt="effectsAlt">
         </div>
         <figcaption>
           <span data-i18n="effectsCap">Actual app interface — Effects tab</span>
-          <span class="mono">1000 × 700 DIP</span>
+          <span class="mono muted">1250 × 875</span>
         </figcaption>
       </figure>
     </div>
@@ -195,12 +211,18 @@
         <p class="tab-note" data-i18n="killsNote">One limitation: the flash is a separate transparent window, so it works only in CS2's Fullscreen Windowed mode — exclusive fullscreen covers it. Sounds do not depend on display mode.</p>
       </div>
       <figure class="shot tab-shot">
+        <div class="frame-bar">
+          <span class="mono frame-id">CH 04</span>
+          <span class="mono" data-i18n="barLive">Live frame</span>
+          <span class="mono muted frame-spec"><span data-i18n="navKills">Kills</span> · 1250 × 875 PX</span>
+        </div>
+        <div class="ruler" aria-hidden="true"></div>
         <div class="shot-frame">
-          <img src="assets/kills.png" width="1250" height="875" alt="CS2 Filters window, Kills tab: flash colour fields, sound toggles with volume and GSI connection status" data-i18n-alt="killsAlt">
+          <img src="assets/kills.png" data-src-en="assets/kills.png" data-src-ru="assets/kills-ru.png" width="1250" height="875" alt="CS2 Filters window, Kills tab: flash colour fields, sound toggles with volume and GSI connection status" data-i18n-alt="killsAlt">
         </div>
         <figcaption>
           <span data-i18n="killsCap">Actual app interface — Kills tab</span>
-          <span class="mono">1000 × 700 DIP</span>
+          <span class="mono muted">1250 × 875</span>
         </figcaption>
       </figure>
     </div>
@@ -251,13 +273,22 @@
 
       <div class="version-block">
         <p class="mono version-label" data-i18n="verLabel">Current version</p>
-        <p class="version-number mono">1.6.24</p>
+        <p class="version-number mono">1.7.0</p>
         <p class="version-date" data-i18n="verDate">December 16, 2026</p>
       </div>
     </div>
 
     <div class="changelog">
-      <div class="changelog-head">
+      <div class="changelog-head is-current">
+        <span class="mono">1.7.0</span>
+        <span class="mono muted">16.12.2026</span>
+      </div>
+      <ul data-i18n-list="cl-1.7.0">
+        <li>RU/EN language switch in the title bar: on first launch the app follows the Windows display language, remembers an explicit choice in settings.ini and translates every tab, hint, dialog and update note.</li>
+        <li>Refreshed interface in the same graphite-and-orange language: grouped rail (presets, behavior, updates), larger preview, clearer slider bank with value hierarchy and one-click reset, instrument-style Effects and Kills modules with section headers.</li>
+        <li>Site screenshots now match the page language, and the Russian name of the Acid trip card is shortened to «Кислота» so it fits the card cleanly.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.6.24</span>
         <span class="mono muted">16.12.2026</span>
       </div>
@@ -280,6 +311,11 @@
         <li>The per-kill sound always plays; 3-, 4- and 5-kill streaks add their own tracks, with the 4th overriding the 3rd and the 5th overriding the 4th; from the 6th kill only the per-kill sound remains. All four sounds have their own toggle and volume, and a new round resets the streak.</li>
         <li>Colours, intensity, fade, vignette, SteamID and sounds apply instantly. The flash works only in CS2's Fullscreen Windowed mode — exclusive fullscreen covers regular windows. Filters and Cowboy are unchanged.</li>
       </ul>
+      <details class="log-more">
+        <summary>
+          <span data-i18n="logOlder">Older releases</span>
+          <span class="mono muted">1.1.0 — 1.6.21</span>
+        </summary>
       <div class="changelog-head is-prev">
         <span class="mono">1.6.21</span>
         <span class="mono muted">16.12.2026</span>
@@ -539,6 +575,7 @@
         <li>Improved game connection states and the before/after preview.</li>
         <li>Fixed minor preset-saving and startup bugs.</li>
       </ul>
+      </details>
       <p class="hash mono" data-i18n="updHash">Feed: hej0n.github.io/cs2filters/updates.json</p>
     </div>
   </section>
@@ -597,11 +634,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2 data-i18n="bandTitle">Install it and try it on your own frame.</h2>
-      <p data-i18n="bandText">Installer v1.6.24. No .NET, no drivers, no administrator rights.</p>
+      <p data-i18n="bandText">Installer v1.7.0. No .NET, no drivers, no administrator rights.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span data-i18n="bandBtn">Download CS2 Filters</span>
-      <span class="btn-meta">Windows x64 · v1.6.24</span>
+      <span class="btn-meta">Windows x64 · v1.7.0</span>
     </a>
   </section>
 </main>
@@ -614,7 +651,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.6.24 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.7.0 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine" data-i18n="footerFine">CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage.</p>
 </footer>
