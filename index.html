@@ -45,7 +45,7 @@
       <div class="hero-actions">
         <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
           <span>Скачать установщик</span>
-          <span class="btn-meta">v1.6.21 · Windows x64</span>
+          <span class="btn-meta">v1.6.22 · Windows x64</span>
         </a>
         <a class="btn btn-ghost" href="#how">Как это работает</a>
       </div>
@@ -163,13 +163,22 @@
 
       <div class="version-block">
         <p class="mono version-label">Текущая версия</p>
-        <p class="version-number mono">1.6.21</p>
+        <p class="version-number mono">1.6.22</p>
         <p class="version-date">16 декабря 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head">
+        <span class="mono">1.6.22</span>
+        <span class="mono muted">16.12.2026</span>
+      </div>
+      <ul>
+        <li>Новая вкладка «Килы»: вспышка экрана и звуки за убийства по данным CS2 GSI, без чтения памяти игры и новой инъекции. Цвет обычного убийства и хедшота настраивается (по умолчанию синий <code>#0A58FF</code>), сила вспышки 60 %, плавное затухание 550 мс, есть режим «Виньетка».</li>
+        <li>Звук каждого убийства играет всегда; серии из 3, 4 и 5 убийств добавляют свои звуки, 4-й перебивает 3-й, 5-й — 4-й, с 6-го остаётся только звук каждого убийства. У каждого из четырёх звуков свой выключатель и громкость, а в новом раунде серия сбрасывается.</li>
+        <li>Цвета, сила, затухание, виньетка, SteamID и звуки применяются сразу. Вспышка работает только в режиме CS2 «Полный экран в окне» — эксклюзивный полный экран перекрывает обычные окна. Фильтры и «Ковбой» не изменились.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.6.21</span>
         <span class="mono muted">16.12.2026</span>
       </div>
@@ -456,6 +465,10 @@
         <p>Да. Фильтр применяется внутри процесса игры к итоговому кадру, поэтому отдельное окно и режим «в окне» не нужны.</p>
       </details>
       <details>
+        <summary>Что умеет вкладка «Килы»?</summary>
+        <p>Вспышка экрана и звуки за убийства по событиям CS2 GSI — без чтения памяти игры. Цвета, сила, затухание, виньетка, SteamID и громкость каждого из четырёх звуков настраиваются в окне и применяются сразу. Вспышка рисуется отдельным прозрачным окном, поэтому работает только в режиме CS2 «Полный экран в окне»; в эксклюзивном полноэкранном режиме её перекрывает игра. Звуки от режима экрана не зависят.</p>
+      </details>
+      <details>
         <summary>Что будет с настройками при обновлении?</summary>
         <p>Настройки и пользовательские пресеты сохраняются в профиле. Установщик заменяет только файлы программы и перезапускает её.</p>
       </details>
@@ -474,11 +487,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2>Поставь и проверь на своём кадре.</h2>
-      <p>Установщик v1.6.21. Без .NET, без драйверов, без прав администратора.</p>
+      <p>Установщик v1.6.22. Без .NET, без драйверов, без прав администратора.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span>Скачать CS2Filters</span>
-      <span class="btn-meta">Windows x64 · v1.6.21</span>
+      <span class="btn-meta">Windows x64 · v1.6.22</span>
     </a>
   </section>
 </main>
@@ -491,7 +504,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.6.21 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.6.22 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine">CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. Программа не обещает обход античита и преимущество в игре.</p>
 </footer>
