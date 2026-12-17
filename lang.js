@@ -133,6 +133,11 @@
     verLabel: "Current version",
     verDate: "December 17, 2026",
     logOlder: "Older releases",
+    "cl-1.7.2": [
+      "Effects: Cowboy keeps an empty gear slot between “?” and the switch, so the help icon sits on the same vertical line as on every other card.",
+      "Sidebar: when an update is available, the “Download update” button now uses the soft accent style — orange tint, border and <code>#FF7A33</code> text — instead of a solid white fill, so primary actions stay in focus.",
+      "Filters: hovering a parameter no longer highlights the cell or enlarges the slider thumb; dragging and the resize cursor are unchanged."
+    ],
     "cl-1.7.1": [
       "Effects now form two tidy columns of equal height: cards with quick settings sit in the top rows, compact cards fill the bottom, and the reserved gear slot keeps the “?” button on one line.",
       "Filters: sliders fill in <code>#FF5500</code> with a white thumb, the active preset is a <code>#1F2229</code> plate with white text, and the preview is frameless with 10 px corners.",
@@ -325,7 +330,7 @@
     faq10Q: "How do I uninstall CS2 Filters?",
     faq10A: "Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings and presets or erase them along with the app.",
     bandTitle: "Install it and try it on your own frame.",
-    bandText: "Installer v1.7.1. No .NET, no drivers, no administrator rights.",
+    bandText: "Installer v1.7.2. No .NET, no drivers, no administrator rights.",
     bandBtn: "Download CS2 Filters",
     footerFine: "CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage."
   };
@@ -447,6 +452,11 @@
     verLabel: "Текущая версия",
     verDate: "17 декабря 2026",
     logOlder: "Прошлые версии",
+    "cl-1.7.2": [
+      "«Эффекты»: у «Ковбоя» между «?» и тумблером остаётся пустая заглушка слота шестерёнки, поэтому иконка «?» стоит на одной вертикали со всеми карточками.",
+      "Сайдбар: когда доступно обновление, кнопка «Скачать обновление» теперь мягкая акцентная — оранжевая заливка 14 %, рамка 30 % и текст <code>#FF7A33</code> вместо сплошной белой заливки, чтобы главные действия оставались в фокусе.",
+      "«Фильтры»: наведение на параметр больше не подсвечивает ячейку и не увеличивает бегунок; перетаскивание и курсор изменения размера остались прежними."
+    ],
     "cl-1.7.1": [
       "«Эффекты» выстроены в две аккуратные колонки одинаковой высоты: карточки с быстрыми настройками занимают верхние ряды, компактные — нижние, а зарезервированное место под шестерёнку держит «?» на одной вертикали.",
       "«Фильтры»: заполнение ползунков — <code>#FF5500</code> с белым бегунком, активный пресет — плашка <code>#1F2229</code> с белым текстом, превью без рамки со скруглением 10 px.",
@@ -639,7 +649,7 @@
     faq10Q: "Как удалить CS2 Filters?",
     faq10A: "Через «Параметры → Приложения» или файл <code>Uninstall.exe</code> в папке установки. При удалении можно оставить настройки и пресеты или стереть их вместе с программой.",
     bandTitle: "Поставь и проверь на своём кадре.",
-    bandText: "Установщик v1.7.1. Без .NET, без драйверов, без прав администратора.",
+    bandText: "Установщик v1.7.2. Без .NET, без драйверов, без прав администратора.",
     bandBtn: "Скачать CS2 Filters",
     footerFine: "CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. CS2 Filters не является читом и не обещает обход античита или преимущество в игре."
   };
