@@ -75,7 +75,7 @@
     effectsTitle: "Joke effects — off by default.",
     effectsLede: "The Effects tab holds optional meme modes that draw over the CS2 frame. They work only in a match, stay off until you enable them, and never replace the color filters.",
     effectsSub: "How the tab works",
-    effectsP1: "Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.",
+    effectsP1: "Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. The “Shared rhythm” button in the header switches to one schedule for all enabled wave effects: N of any of them per T seconds, with a random kind on every event, while each effect keeps its own wave duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.",
     effectsP2: "Two joke modes simulate standard Windows input: Stamina holds your walk key (Shift by default) when the bar runs out, and Epilepsy moves the mouse to shake the crosshair. Both make the game harder, never easier, and F9 or “Stop everything” ends all effects and releases Shift immediately.",
     effectsP3: "Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.",
     effectsAlt: "CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings",
@@ -133,6 +133,11 @@
     verLabel: "Current version",
     verDate: "December 17, 2026",
     logOlder: "Older releases",
+    "cl-1.7.4": [
+      "Effects: a “Shared rhythm” button in the page header enables one schedule for all enabled wave effects — N of any of them per T seconds (default 2 in 40 s), with a random wave kind picked for each event. Individual “Effects per period” and “Period” no longer apply in this mode, while each effect keeps its own wave duration.",
+      "The “Shared rhythm” window has a toggle, “Any effects per period” (1–10) and “Period” (10–300 s, step 5); changes are saved instantly and the enabled button shows “Shared rhythm · N / T s”.",
+      "Switching the mode, count, period or the set of enabled wave effects rebuilds the shared schedule from the current moment without cutting running waves. “Check in game” still previews effects one by one and returns to the shared schedule."
+    ],
     "cl-1.7.3": [
       "Effects: each wave effect now has “Effects per period” (1–10) and “Period” (10–300 s) instead of pause “from/to”, plus its own wave duration; within each period it fires exactly N times at random moments.",
       "Overlapping waves no longer wait for one another: different effects start together, and a repeated trigger of the same effect restarts its wave. The sidebar shows “name +N” when several waves are active.",
@@ -399,7 +404,7 @@
     effectsTitle: "Шуточные эффекты — выключены по умолчанию.",
     effectsLede: "На вкладке «Эффекты» — необязательные шуточные режимы, которые рисуются поверх кадра CS2. Они работают только в матче, включаются вручную и не заменяют цветовые фильтры.",
     effectsSub: "Как устроена вкладка",
-    effectsP1: "Всё на вкладке включается по желанию. Включите «Режим эффектов» и выберите нужные режимы; они работают только в матче, поэтому меню и лобби остаются чистыми. У каждого волнового эффекта своё расписание: «Эффектов за период» и «Период» — за отрезок времени эффект срабатывает заданное число раз в случайные моменты, а пересекающиеся волны идут одновременно. «Моргание» и «Стамина» работают на собственных таймерах, «Шизофрения» сама запускает котов и звуки, а «Ковбой» реагирует на инвентарь через CS2 GSI.",
+    effectsP1: "Всё на вкладке включается по желанию. Включите «Режим эффектов» и выберите нужные режимы; они работают только в матче, поэтому меню и лобби остаются чистыми. У каждого волнового эффекта своё расписание: «Эффектов за период» и «Период» — за отрезок времени эффект срабатывает заданное число раз в случайные моменты, а пересекающиеся волны идут одновременно. Кнопка «Общий ритм» в шапке включает одно расписание на все включённые волновые эффекты: N любых из них за T секунд, вид выбирается случайно на каждое событие, а длительность волны у каждого эффекта остаётся своя. «Моргание» и «Стамина» работают на собственных таймерах, «Шизофрения» сама запускает котов и звуки, а «Ковбой» реагирует на инвентарь через CS2 GSI.",
     effectsP2: "Два шуточных режима имитируют обычный ввод Windows: «Стамина» зажимает клавишу шага (по умолчанию Shift), когда полоска запаса пустеет, а «Эпилепсия» двигает мышь, чтобы трясти прицел. Оба усложняют игру, а не помогают, а F9 или «Остановить всё» сразу выключают эффекты и отпускают Shift.",
     effectsP3: "«Эпилепсия» больше не стреляет. С версии 1.6.24 убраны синтетические нажатия ЛКМ, подмена ввода в модулях игры и отправка сообщений в окно — остались только дрожь кадра и тряска прицела.",
     effectsAlt: "Окно CS2 Filters, вкладка «Эффекты»: карточки десяти эффектов с переключателями и настройками",
@@ -457,6 +462,11 @@
     verLabel: "Текущая версия",
     verDate: "17 декабря 2026",
     logOlder: "Прошлые версии",
+    "cl-1.7.4": [
+      "«Эффекты»: кнопка «Общий ритм» в шапке включает одно расписание на все включённые волновые эффекты — N любых из них за T секунд (по умолчанию 2 за 40 с), вид на каждое событие выбирается случайно. Индивидуальные «Эффектов за период» и «Период» в этом режиме не действуют, а длительность волны у каждого эффекта остаётся своя.",
+      "Окно «Общий ритм»: переключатель, «Любых эффектов за период» (1–10) и «Период» (10–300 с, шаг 5); изменения сохраняются сразу, а включённая кнопка показывает «Общий ритм · N / T с».",
+      "Переключение режима, числа, периода или набора включённых волновых эффектов пересоздаёт общее расписание от текущего момента; уже идущие волны не обрываются. «Проверить в игре» по-прежнему показывает эффекты по очереди и возвращает общее расписание."
+    ],
     "cl-1.7.3": [
       "«Эффекты»: у каждого волнового эффекта вместо паузы «от/до» теперь «Эффектов за период» (1–10) и «Период» (10–300 с), а длительность волны осталась отдельной настройкой; за период эффект срабатывает ровно N раз в случайные моменты.",
       "Пересекающиеся волны больше не ждут друг друга: разные эффекты запускаются одновременно, а повтор того же эффекта перезапускает его волну. В рельсе при нескольких волнах видно «имя +N».",

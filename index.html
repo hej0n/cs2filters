@@ -57,7 +57,7 @@
         <div class="hero-actions">
           <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
             <span data-i18n="heroDownload">Download installer</span>
-            <span class="btn-meta">v1.7.3 · Windows x64</span>
+            <span class="btn-meta">v1.7.4 · Windows x64</span>
           </a>
           <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
         </div>
@@ -156,7 +156,7 @@
     <div class="tab-feature">
       <div class="tab-copy">
         <h3 data-i18n="effectsSub">How the tab works</h3>
-        <p data-i18n="effectsP1">Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Wave effects take turns, one at a time, each with its own pause and duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.</p>
+        <p data-i18n="effectsP1">Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. The “Shared rhythm” button in the header switches to one schedule for all enabled wave effects: N of any of them per T seconds, with a random kind on every event, while each effect keeps its own wave duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.</p>
         <p data-i18n="effectsP2">Two joke modes simulate standard Windows input: Stamina holds your walk key (Shift by default) when the bar runs out, and Epilepsy moves the mouse to shake the crosshair. Both make the game harder, never easier, and F9 or “Stop everything” ends all effects and releases Shift immediately.</p>
         <p class="tab-note" data-i18n="effectsP3">Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.</p>
       </div>
@@ -270,13 +270,22 @@
 
       <div class="version-block">
         <p class="mono version-label" data-i18n="verLabel">Current version</p>
-        <p class="version-number mono">1.7.3</p>
+        <p class="version-number mono">1.7.4</p>
         <p class="version-date" data-i18n="verDate">December 17, 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head is-current">
+        <span class="mono">1.7.4</span>
+        <span class="mono muted">17.12.2026</span>
+      </div>
+      <ul data-i18n-list="cl-1.7.4">
+        <li>Effects: a “Shared rhythm” button in the page header enables one schedule for all enabled wave effects — N of any of them per T seconds (default 2 in 40 s), with a random wave kind picked for each event. Individual “Effects per period” and “Period” no longer apply in this mode, while each effect keeps its own wave duration.</li>
+        <li>The “Shared rhythm” window has a toggle, “Any effects per period” (1–10) and “Period” (10–300 s, step 5); changes are saved instantly and the enabled button shows “Shared rhythm · N / T s”.</li>
+        <li>Switching the mode, count, period or the set of enabled wave effects rebuilds the shared schedule from the current moment without cutting running waves. “Check in game” still previews effects one by one and returns to the shared schedule.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.7.3</span>
         <span class="mono muted">17.12.2026</span>
       </div>
@@ -658,11 +667,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2 data-i18n="bandTitle">Install it and try it on your own frame.</h2>
-      <p data-i18n="bandText">Installer v1.7.3. No .NET, no drivers, no administrator rights.</p>
+      <p data-i18n="bandText">Installer v1.7.4. No .NET, no drivers, no administrator rights.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span data-i18n="bandBtn">Download CS2 Filters</span>
-      <span class="btn-meta">Windows x64 · v1.7.3</span>
+      <span class="btn-meta">Windows x64 · v1.7.4</span>
     </a>
   </section>
 </main>
@@ -675,7 +684,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.7.3 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.7.4 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine" data-i18n="footerFine">CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage.</p>
 </footer>
