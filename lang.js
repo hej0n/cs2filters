@@ -75,7 +75,7 @@
     effectsTitle: "Joke effects — off by default.",
     effectsLede: "The Effects tab holds optional meme modes that draw over the CS2 frame. They work only in a match, stay off until you enable them, and never replace the color filters.",
     effectsSub: "How the tab works",
-    effectsP1: "Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Wave effects take turns, one at a time, each with its own pause and duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.",
+    effectsP1: "Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.",
     effectsP2: "Two joke modes simulate standard Windows input: Stamina holds your walk key (Shift by default) when the bar runs out, and Epilepsy moves the mouse to shake the crosshair. Both make the game harder, never easier, and F9 or “Stop everything” ends all effects and releases Shift immediately.",
     effectsP3: "Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.",
     effectsAlt: "CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings",
@@ -133,6 +133,11 @@
     verLabel: "Current version",
     verDate: "December 17, 2026",
     logOlder: "Older releases",
+    "cl-1.7.3": [
+      "Effects: each wave effect now has “Effects per period” (1–10) and “Period” (10–300 s) instead of pause “from/to”, plus its own wave duration; within each period it fires exactly N times at random moments.",
+      "Overlapping waves no longer wait for one another: different effects start together, and a repeated trigger of the same effect restarts its wave. The sidebar shows “name +N” when several waves are active.",
+      "Existing pause settings from settings.ini migrate automatically to the new rhythm, and “Check in game” still previews effects one by one before returning to the normal schedule."
+    ],
     "cl-1.7.2": [
       "Effects: Cowboy keeps an empty gear slot between “?” and the switch, so the help icon sits on the same vertical line as on every other card.",
       "Sidebar: when an update is available, the “Download update” button now uses the soft accent style — orange tint, border and <code>#FF7A33</code> text — instead of a solid white fill, so primary actions stay in focus.",
@@ -330,7 +335,7 @@
     faq10Q: "How do I uninstall CS2 Filters?",
     faq10A: "Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings and presets or erase them along with the app.",
     bandTitle: "Install it and try it on your own frame.",
-    bandText: "Installer v1.7.2. No .NET, no drivers, no administrator rights.",
+    bandText: "Installer v1.7.3. No .NET, no drivers, no administrator rights.",
     bandBtn: "Download CS2 Filters",
     footerFine: "CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage."
   };
@@ -394,7 +399,7 @@
     effectsTitle: "Шуточные эффекты — выключены по умолчанию.",
     effectsLede: "На вкладке «Эффекты» — необязательные шуточные режимы, которые рисуются поверх кадра CS2. Они работают только в матче, включаются вручную и не заменяют цветовые фильтры.",
     effectsSub: "Как устроена вкладка",
-    effectsP1: "Всё на вкладке включается по желанию. Включите «Режим эффектов» и выберите нужные режимы; они работают только в матче, поэтому меню и лобби остаются чистыми. Волновые эффекты сменяют друг друга по одному, у каждого свои пауза и длительность. «Моргание» и «Стамина» работают на собственных таймерах, «Шизофрения» сама запускает котов и звуки, а «Ковбой» реагирует на инвентарь через CS2 GSI.",
+    effectsP1: "Всё на вкладке включается по желанию. Включите «Режим эффектов» и выберите нужные режимы; они работают только в матче, поэтому меню и лобби остаются чистыми. У каждого волнового эффекта своё расписание: «Эффектов за период» и «Период» — за отрезок времени эффект срабатывает заданное число раз в случайные моменты, а пересекающиеся волны идут одновременно. «Моргание» и «Стамина» работают на собственных таймерах, «Шизофрения» сама запускает котов и звуки, а «Ковбой» реагирует на инвентарь через CS2 GSI.",
     effectsP2: "Два шуточных режима имитируют обычный ввод Windows: «Стамина» зажимает клавишу шага (по умолчанию Shift), когда полоска запаса пустеет, а «Эпилепсия» двигает мышь, чтобы трясти прицел. Оба усложняют игру, а не помогают, а F9 или «Остановить всё» сразу выключают эффекты и отпускают Shift.",
     effectsP3: "«Эпилепсия» больше не стреляет. С версии 1.6.24 убраны синтетические нажатия ЛКМ, подмена ввода в модулях игры и отправка сообщений в окно — остались только дрожь кадра и тряска прицела.",
     effectsAlt: "Окно CS2 Filters, вкладка «Эффекты»: карточки десяти эффектов с переключателями и настройками",
@@ -452,6 +457,11 @@
     verLabel: "Текущая версия",
     verDate: "17 декабря 2026",
     logOlder: "Прошлые версии",
+    "cl-1.7.3": [
+      "«Эффекты»: у каждого волнового эффекта вместо паузы «от/до» теперь «Эффектов за период» (1–10) и «Период» (10–300 с), а длительность волны осталась отдельной настройкой; за период эффект срабатывает ровно N раз в случайные моменты.",
+      "Пересекающиеся волны больше не ждут друг друга: разные эффекты запускаются одновременно, а повтор того же эффекта перезапускает его волну. В рельсе при нескольких волнах видно «имя +N».",
+      "Старые паузы из settings.ini переносятся в новый ритм автоматически; «Проверить в игре» по-прежнему показывает эффекты по очереди, а затем возвращает обычное расписание."
+    ],
     "cl-1.7.2": [
       "«Эффекты»: у «Ковбоя» между «?» и тумблером остаётся пустая заглушка слота шестерёнки, поэтому иконка «?» стоит на одной вертикали со всеми карточками.",
       "Сайдбар: когда доступно обновление, кнопка «Скачать обновление» теперь мягкая акцентная — оранжевая заливка 14 %, рамка 30 % и текст <code>#FF7A33</code> вместо сплошной белой заливки, чтобы главные действия оставались в фокусе.",
@@ -649,7 +659,7 @@
     faq10Q: "Как удалить CS2 Filters?",
     faq10A: "Через «Параметры → Приложения» или файл <code>Uninstall.exe</code> в папке установки. При удалении можно оставить настройки и пресеты или стереть их вместе с программой.",
     bandTitle: "Поставь и проверь на своём кадре.",
-    bandText: "Установщик v1.7.2. Без .NET, без драйверов, без прав администратора.",
+    bandText: "Установщик v1.7.3. Без .NET, без драйверов, без прав администратора.",
     bandBtn: "Скачать CS2 Filters",
     footerFine: "CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. CS2 Filters не является читом и не обещает обход античита или преимущество в игре."
   };

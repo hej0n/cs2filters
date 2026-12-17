@@ -57,7 +57,7 @@
         <div class="hero-actions">
           <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
             <span data-i18n="heroDownload">Download installer</span>
-            <span class="btn-meta">v1.7.2 · Windows x64</span>
+            <span class="btn-meta">v1.7.3 · Windows x64</span>
           </a>
           <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
         </div>
@@ -270,13 +270,22 @@
 
       <div class="version-block">
         <p class="mono version-label" data-i18n="verLabel">Current version</p>
-        <p class="version-number mono">1.7.2</p>
+        <p class="version-number mono">1.7.3</p>
         <p class="version-date" data-i18n="verDate">December 17, 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head is-current">
+        <span class="mono">1.7.3</span>
+        <span class="mono muted">17.12.2026</span>
+      </div>
+      <ul data-i18n-list="cl-1.7.3">
+        <li>Effects: each wave effect now has “Effects per period” (1–10) and “Period” (10–300 s) instead of pause “from/to”, plus its own wave duration; within each period it fires exactly N times at random moments.</li>
+        <li>Overlapping waves no longer wait for one another: different effects start together, and a repeated trigger of the same effect restarts its wave. The sidebar shows “name +N” when several waves are active.</li>
+        <li>Existing pause settings from settings.ini migrate automatically to the new rhythm, and “Check in game” still previews effects one by one before returning to the normal schedule.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.7.2</span>
         <span class="mono muted">17.12.2026</span>
       </div>
@@ -649,11 +658,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2 data-i18n="bandTitle">Install it and try it on your own frame.</h2>
-      <p data-i18n="bandText">Installer v1.7.2. No .NET, no drivers, no administrator rights.</p>
+      <p data-i18n="bandText">Installer v1.7.3. No .NET, no drivers, no administrator rights.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span data-i18n="bandBtn">Download CS2 Filters</span>
-      <span class="btn-meta">Windows x64 · v1.7.2</span>
+      <span class="btn-meta">Windows x64 · v1.7.3</span>
     </a>
   </section>
 </main>
@@ -666,7 +675,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.7.2 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.7.3 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine" data-i18n="footerFine">CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage.</p>
 </footer>

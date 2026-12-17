@@ -1,8 +1,8 @@
 {
   "url": "https://hej0n.github.io/cs2filters/assets/CS2FiltersSetup.exe",
-  "notes": "Финальные штрихи: у «Ковбоя» пустой слот шестерёнки держит «?» на одной вертикали; в сайдбаре кнопка доступного обновления стала мягкой акцентной (оранжевая заливка, рамка и текст #FF7A33); в «Фильтрах» наведение на параметр больше не подсвечивает ячейку и не увеличивает бегунок.",
-  "notes_en": "Final polish: Cowboy keeps an empty gear slot so “?” stays on one vertical line; in the sidebar the available-update button now uses the soft accent style (orange tint, border and #FF7A33 text); in Filters hovering a parameter no longer highlights the cell or enlarges the slider thumb.",
-  "version": "1.7.2",
-  "sha256": "e7417fd6830a26598d0b06cb79ab895a45c15e083c4f91d0df5d942f8b6afc33",
+  "notes": "Эффекты: у каждого волнового эффекта вместо паузы «от/до» теперь «Эффектов за период» (1–10) и «Период» (10–300 с), а длительность волны осталась отдельной настройкой; за период эффект срабатывает ровно N раз в случайные моменты. Пересекающиеся волны больше не ждут друг друга: разные эффекты запускаются одновременно, а повтор того же эффекта перезапускает его волну. В рельсе при нескольких волнах видно «имя +N». Старые паузы из settings.ini переносятся в новый ритм автоматически; «Проверить в игре» по-прежнему показывает эффекты по очереди, а затем возвращает обычное расписание.",
+  "notes_en": "Effects: each wave effect now has “Effects per period” (1–10) and “Period” (10–300 s) instead of pause “from/to”, plus its own wave duration; within each period it fires exactly N times at random moments. Overlapping waves no longer wait for one another: different effects start together, and a repeated trigger of the same effect restarts its wave. The sidebar shows “name +N” when several waves are active. Existing pause settings from settings.ini migrate automatically to the new rhythm, and “Check in game” still previews effects one by one before returning to the normal schedule.",
+  "version": "1.7.3",
+  "sha256": "b63d68d5a433e8b15f1415907d7b387d9ef37de5f59ba65ade6e6dee1f36264e",
   "date": "2026-12-17"
 }
