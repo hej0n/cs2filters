@@ -131,8 +131,13 @@
     updTitle: "New versions arrive inside the app.",
     updText: "On startup CS2 Filters quietly checks the update feed. If a newer version exists, a line appears at the bottom of the left rail: download, SHA-256 verification and installation are launched from the app. Settings and presets stay in place.",
     verLabel: "Current version",
-    verDate: "December 16, 2026",
+    verDate: "December 17, 2026",
     logOlder: "Older releases",
+    "cl-1.7.1": [
+      "Effects now form two tidy columns of equal height: cards with quick settings sit in the top rows, compact cards fill the bottom, and the reserved gear slot keeps the “?” button on one line.",
+      "Filters: sliders fill in <code>#FF5500</code> with a white thumb, the active preset is a <code>#1F2229</code> plate with white text, and the preview is frameless with 10 px corners.",
+      "Kills: new default flash colours — <code>#3B82F6</code> for a regular kill and <code>#EF4444</code> for a headshot (old <code>#0A58FF</code> migrates on load), 6 px swatches with a subtle outline, sound row dividers and equal Port / SteamID fields."
+    ],
     "cl-1.7.0": [
       "RU/EN language switch in the title bar: on first launch the app follows the Windows display language, remembers an explicit choice in settings.ini and translates every tab, hint, dialog and update note.",
       "Refreshed interface in the same graphite-and-orange language: grouped rail (presets, behavior, updates), larger preview, clearer slider bank with value hierarchy and one-click reset, instrument-style Effects and Kills modules with section headers.",
@@ -320,7 +325,7 @@
     faq10Q: "How do I uninstall CS2 Filters?",
     faq10A: "Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings and presets or erase them along with the app.",
     bandTitle: "Install it and try it on your own frame.",
-    bandText: "Installer v1.7.0. No .NET, no drivers, no administrator rights.",
+    bandText: "Installer v1.7.1. No .NET, no drivers, no administrator rights.",
     bandBtn: "Download CS2 Filters",
     footerFine: "CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage."
   };
@@ -440,8 +445,13 @@
     updTitle: "Новая версия приходит в окно программы.",
     updText: "При запуске CS2 Filters тихо проверяет канал обновлений. Если версия новее, внизу левого рельса появляется строка «Доступна версия»: скачивание, проверка SHA-256 и установка запускаются из программы. Настройки и пресеты остаются на месте.",
     verLabel: "Текущая версия",
-    verDate: "16 декабря 2026",
+    verDate: "17 декабря 2026",
     logOlder: "Прошлые версии",
+    "cl-1.7.1": [
+      "«Эффекты» выстроены в две аккуратные колонки одинаковой высоты: карточки с быстрыми настройками занимают верхние ряды, компактные — нижние, а зарезервированное место под шестерёнку держит «?» на одной вертикали.",
+      "«Фильтры»: заполнение ползунков — <code>#FF5500</code> с белым бегунком, активный пресет — плашка <code>#1F2229</code> с белым текстом, превью без рамки со скруглением 10 px.",
+      "«Килы»: новые цвета вспышки по умолчанию — <code>#3B82F6</code> за обычное убийство и <code>#EF4444</code> за хедшот (старый <code>#0A58FF</code> мигрирует при загрузке), свотчи 6 px с тонкой обводкой, разделители строк в «Звуках» и одинаковые поля «Порт» и «SteamID»."
+    ],
     "cl-1.7.0": [
       "Переключатель языка RU/EN в титлбаре: при первом запуске программа следует языку Windows, запоминает выбор в settings.ini и переводит все вкладки, подсказки, диалоги и примечания к обновлениям.",
       "Обновлённый интерфейс в том же графитово-оранжевом языке: сгруппированный рельс (пресеты, поведение, обновления), крупное превью, понятный блок ползунков с иерархией значений и сбросом в один клик, приборные модули «Эффекты» и «Килы» с заголовками разделов.",
@@ -629,7 +639,7 @@
     faq10Q: "Как удалить CS2 Filters?",
     faq10A: "Через «Параметры → Приложения» или файл <code>Uninstall.exe</code> в папке установки. При удалении можно оставить настройки и пресеты или стереть их вместе с программой.",
     bandTitle: "Поставь и проверь на своём кадре.",
-    bandText: "Установщик v1.7.0. Без .NET, без драйверов, без прав администратора.",
+    bandText: "Установщик v1.7.1. Без .NET, без драйверов, без прав администратора.",
     bandBtn: "Скачать CS2 Filters",
     footerFine: "CS2 Filters не связан с Valve Corporation. Counter-Strike 2 — товарный знак Valve Corporation. CS2 Filters не является читом и не обещает обход античита или преимущество в игре."
   };
@@ -726,6 +736,46 @@
     }
   }
 
+  function initSpy() {
+    var links = document.querySelectorAll('.nav a[href^="#"]');
+    if (!links.length) return;
+    var items = [];
+    for (var i = 0; i < links.length; i++) {
+      var sec = document.getElementById(links[i].getAttribute("href").slice(1));
+      if (sec) items.push({ link: links[i], sec: sec });
+    }
+    if (!items.length) return;
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var line = window.scrollY + 140;
+      var current = null;
+      for (var j = 0; j < items.length; j++) {
+        if (items[j].sec.offsetTop <= line) current = items[j].link;
+      }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        current = items[items.length - 1].link;
+      }
+      for (var k = 0; k < items.length; k++) {
+        var active = items[k].link === current;
+        items[k].link.classList.toggle("is-active", active);
+        if (active) items[k].link.setAttribute("aria-current", "location");
+        else items[k].link.removeAttribute("aria-current");
+      }
+    }
+
+    function request() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }
+
+    window.addEventListener("scroll", request, { passive: true });
+    window.addEventListener("resize", request);
+    update();
+  }
+
   function init() {
     applyLang(getSavedLang());
     var buttons = document.querySelectorAll("[data-lang]");
@@ -736,6 +786,7 @@
         applyLang(lang);
       });
     }
+    initSpy();
   }
 
   if (document.readyState === "loading") {

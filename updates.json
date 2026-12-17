@@ -1,8 +1,8 @@
 {
   "url": "https://hej0n.github.io/cs2filters/assets/CS2FiltersSetup.exe",
-  "notes": "Переключатель языка RU/EN в окне программы: при первом запуске язык берётся из Windows, выбор запоминается в settings.ini, переведены все вкладки, подсказки и диалоги. Обновлён интерфейс: сгруппированный рельс, крупное превью, понятный блок ползунков со сбросом. Скриншоты на сайте теперь на языке страницы.",
-  "notes_en": "RU/EN language switch in the app window: on first launch it follows Windows, the choice is saved in settings.ini, and all tabs, hints and dialogs are translated. Refreshed interface: grouped rail, larger preview, clearer slider bank with reset. Site screenshots now match the page language.",
-  "version": "1.7.0",
-  "sha256": "78fa527219673ea8d10439f72f41f0abfa0a066f69d9fc06a3f659ea1fb4a577",
-  "date": "2026-12-16"
+  "notes": "Финальная полировка интерфейса: «Эффекты» выровнены в две аккуратные колонки, ползунки «Фильтров» заполняются фирменным оранжевым с белым бегунком, превью без рамки, активный пресет — плашка surface-2. В «Килах» новые цвета вспышки по умолчанию (#3B82F6 и #EF4444), аккуратные свотчи, разделители строк звуков и одинаковые поля «Порт» и «SteamID».",
+  "notes_en": "Final interface polish: Effects cards align in two tidy columns, Filters sliders fill in brand orange with a white thumb, the preview is frameless and the active preset is a surface-2 plate. Kills adds new default flash colours (#3B82F6 and #EF4444), refined swatches, sound row dividers and equal Port / SteamID fields.",
+  "version": "1.7.1",
+  "sha256": "0761bc0ef59ebad9afe1140f38903fa235453d6b707f40e4878bdda96fd28452",
+  "date": "2026-12-17"
 }

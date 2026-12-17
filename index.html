@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CS2 Filters — color correction, joke effects and kill highlights for CS2</title>
 <meta name="description" content="A native Windows app for Counter-Strike 2: nine color parameters, live before/after preview, optional joke effects and kill flash/sounds via CS2 GSI. Not a cheat: no memory reading, no aimbot, no auto-fire.">
-<meta name="theme-color" content="#0A0B0E">
+<meta name="theme-color" content="#0C0D0F">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CS2 Filters — color correction, joke effects and kill highlights for CS2">
@@ -23,7 +23,7 @@
   <div class="wrap head-inner">
     <a class="brand" href="./" aria-label="CS2 Filters — home" data-i18n-aria-label="brandAria">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13.44" fill="#FF6B2C"/><g stroke="#1B0D05" stroke-width="3.072" stroke-linecap="round"><path d="M14.08 19.2h35.84M14.08 32h35.84M14.08 44.8h35.84"/></g><g fill="#1B0D05"><rect x="22.72" y="13.76" width="5.76" height="10.88" rx="2.88"/><rect x="37.44" y="26.56" width="5.76" height="10.88" rx="2.88"/><rect x="27.2" y="39.36" width="5.76" height="10.88" rx="2.88"/></g></svg>
+        <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#F4F4F5"/><g stroke="#0C0D0F" stroke-width="3.712" stroke-linecap="round"><path d="M14.08 19.2h35.84M14.08 32h35.84M14.08 44.8h35.84"/></g><g fill="#0C0D0F"><rect x="22.98" y="14.08" width="5.25" height="10.24" rx="2.62"/><rect x="37.70" y="26.88" width="5.25" height="10.24" rx="2.62"/><rect x="27.46" y="39.68" width="5.25" height="10.24" rx="2.62"/></g></svg>
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
@@ -57,7 +57,7 @@
         <div class="hero-actions">
           <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
             <span data-i18n="heroDownload">Download installer</span>
-            <span class="btn-meta">v1.7.0 · Windows x64</span>
+            <span class="btn-meta">v1.7.1 · Windows x64</span>
           </a>
           <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
         </div>
@@ -71,7 +71,6 @@
         <span class="mono" data-i18n="barLive">Live frame</span>
         <span class="mono muted frame-spec"><span data-i18n="navFilters">Filters</span> · 1250 × 875 PX</span>
       </div>
-      <div class="ruler" aria-hidden="true"></div>
       <div class="shot-frame">
         <img src="assets/ui.png" data-src-en="assets/ui.png" data-src-ru="assets/ui-ru.png" width="1250" height="875" alt="CS2 Filters window, Filters tab: presets rail, before/after preview and nine color sliders" data-i18n-alt="figFiltersAlt">
       </div>
@@ -167,7 +166,6 @@
           <span class="mono" data-i18n="barLive">Live frame</span>
           <span class="mono muted frame-spec"><span data-i18n="navEffects">Effects</span> · 1250 × 875 PX</span>
         </div>
-        <div class="ruler" aria-hidden="true"></div>
         <div class="shot-frame">
           <img src="assets/effects.png" data-src-en="assets/effects.png" data-src-ru="assets/effects-ru.png" width="1250" height="875" alt="CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings" data-i18n-alt="effectsAlt">
         </div>
@@ -216,7 +214,6 @@
           <span class="mono" data-i18n="barLive">Live frame</span>
           <span class="mono muted frame-spec"><span data-i18n="navKills">Kills</span> · 1250 × 875 PX</span>
         </div>
-        <div class="ruler" aria-hidden="true"></div>
         <div class="shot-frame">
           <img src="assets/kills.png" data-src-en="assets/kills.png" data-src-ru="assets/kills-ru.png" width="1250" height="875" alt="CS2 Filters window, Kills tab: flash colour fields, sound toggles with volume and GSI connection status" data-i18n-alt="killsAlt">
         </div>
@@ -273,13 +270,22 @@
 
       <div class="version-block">
         <p class="mono version-label" data-i18n="verLabel">Current version</p>
-        <p class="version-number mono">1.7.0</p>
+        <p class="version-number mono">1.7.1</p>
         <p class="version-date" data-i18n="verDate">December 16, 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head is-current">
+        <span class="mono">1.7.1</span>
+        <span class="mono muted">17.12.2026</span>
+      </div>
+      <ul data-i18n-list="cl-1.7.1">
+        <li>Effects now form two tidy columns of equal height: cards with quick settings sit in the top rows, compact cards fill the bottom, and the reserved gear slot keeps the “?” button on one line.</li>
+        <li>Filters: sliders fill in #FF5500 with a white thumb, the active preset is a #1F2229 plate with white text, and the preview is frameless with 10 px corners.</li>
+        <li>Kills: new default flash colours — #3B82F6 for a regular kill and #EF4444 for a headshot (old #0A58FF migrates on load), 6 px swatches with a subtle outline, sound row dividers and equal Port / SteamID fields.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.7.0</span>
         <span class="mono muted">16.12.2026</span>
       </div>
@@ -634,11 +640,11 @@
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
       <h2 data-i18n="bandTitle">Install it and try it on your own frame.</h2>
-      <p data-i18n="bandText">Installer v1.7.0. No .NET, no drivers, no administrator rights.</p>
+      <p data-i18n="bandText">Installer v1.7.1. No .NET, no drivers, no administrator rights.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span data-i18n="bandBtn">Download CS2 Filters</span>
-      <span class="btn-meta">Windows x64 · v1.7.0</span>
+      <span class="btn-meta">Windows x64 · v1.7.1</span>
     </a>
   </section>
 </main>
@@ -647,11 +653,11 @@
   <div class="foot-top">
     <a class="brand" href="./" aria-label="CS2 Filters — home" data-i18n-aria-label="brandAria">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13.44" fill="#FF6B2C"/><g stroke="#1B0D05" stroke-width="3.072" stroke-linecap="round"><path d="M14.08 19.2h35.84M14.08 32h35.84M14.08 44.8h35.84"/></g><g fill="#1B0D05"><rect x="22.72" y="13.76" width="5.76" height="10.88" rx="2.88"/><rect x="37.44" y="26.56" width="5.76" height="10.88" rx="2.88"/><rect x="27.2" y="39.36" width="5.76" height="10.88" rx="2.88"/></g></svg>
+        <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#F4F4F5"/><g stroke="#0C0D0F" stroke-width="3.712" stroke-linecap="round"><path d="M14.08 19.2h35.84M14.08 32h35.84M14.08 44.8h35.84"/></g><g fill="#0C0D0F"><rect x="22.98" y="14.08" width="5.25" height="10.24" rx="2.62"/><rect x="37.70" y="26.88" width="5.25" height="10.24" rx="2.62"/><rect x="27.46" y="39.68" width="5.25" height="10.24" rx="2.62"/></g></svg>
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.7.0 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.7.1 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine" data-i18n="footerFine">CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage.</p>
 </footer>
