@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CS2 Filters — color correction, joke effects and kill highlights for CS2</title>
-<meta name="description" content="A native Windows app for Counter-Strike 2: nine color parameters, live before/after preview, optional joke effects and kill flash/sounds via CS2 GSI. Not a cheat: no memory reading, no aimbot, no auto-fire.">
+<title>CS2 Filters — whole-screen filters, joke effects and kill highlights for CS2</title>
+<meta name="description" content="A native Windows app: whole-screen color filters with display gamma and NVIDIA DVC, no DLL or injection; optional joke effects in CS2; kill flash and sounds via official CS2 GSI. Not a cheat.">
 <meta name="theme-color" content="#0C0D0F">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CS2 Filters — color correction, joke effects and kill highlights for CS2">
-<meta property="og:description" content="Color correction inside the CS2 frame, optional joke effects and kill flash/sounds via GSI. Your desktop, browser and recordings stay untouched. Not a cheat.">
+<meta property="og:title" content="CS2 Filters — whole-screen filters, joke effects and kill highlights for CS2">
+<meta property="og:description" content="Whole-screen color filters without a DLL or injection, optional joke effects inside CS2 and kill flash/sounds via official GSI. Honest about risks and limits. Not a cheat.">
 <meta property="og:url" content="https://hej0n.github.io/cs2filters/">
 <meta property="og:image" content="https://hej0n.github.io/cs2filters/assets/ui.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -49,15 +49,15 @@
   <section class="hero wrap">
     <div class="hero-top">
       <div class="hero-copy">
-        <h1><span data-i18n="heroTitleLead">Color correction</span> <span class="dim" data-i18n="heroTitleDim">only inside the CS2 frame.</span></h1>
+        <h1><span data-i18n="heroTitleLead">Whole-screen color filters.</span> <span class="dim" data-i18n="heroTitleDim">Joke effects and kill highlights for CS2.</span></h1>
         <p class="hero-spec mono"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="heroSpec">Windows 10/11 · x64 · no .NET</span></p>
       </div>
       <div class="hero-side">
-        <p class="lede" data-i18n="heroLede">Nine color parameters, a live before/after preview and ready-made presets. Color correction is applied only to the CS2 frame — your desktop, browser and recordings stay untouched. It is not a cheat: no memory access, no aimbot, no auto-fire.</p>
+        <p class="lede" data-i18n="heroLede">Filters change the whole display — display gamma and NVIDIA saturation — with no DLL and no injection, and restore the original colors on exit. Kills adds a flash and sounds from official CS2 GSI. Effects is the only risky tab: eleven joke modes via CS2FiltersHook.dll inside CS2, off by default. Not a cheat: no memory reading, no aimbot, no auto-fire.</p>
         <div class="hero-actions">
           <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
             <span data-i18n="heroDownload">Download installer</span>
-            <span class="btn-meta">v1.7.4 · Windows x64</span>
+            <span class="btn-meta">v1.7.5 · Windows x64</span>
           </a>
           <a class="btn btn-ghost" href="#how" data-i18n="heroHow">How it works</a>
         </div>
@@ -72,7 +72,7 @@
         <span class="mono muted frame-spec"><span data-i18n="navFilters">Filters</span> · 1250 × 875 PX</span>
       </div>
       <div class="shot-frame">
-        <img src="assets/ui.png" data-src-en="assets/ui.png" data-src-ru="assets/ui-ru.png" width="1250" height="875" alt="CS2 Filters window, Filters tab: presets rail, before/after preview and nine color sliders" data-i18n-alt="figFiltersAlt">
+        <img src="assets/ui.png" data-src-en="assets/ui.png" data-src-ru="assets/ui-ru.png" width="1250" height="875" alt="CS2 Filters window, Filters tab: six gamma and color sliders, NVIDIA saturation and vibrance, and honest scope notes" data-i18n-alt="figFiltersAlt">
       </div>
       <figcaption>
         <span data-i18n="figFiltersCap">Actual app interface — Filters tab</span>
@@ -83,9 +83,9 @@
 
   <section id="how" class="section wrap">
     <header class="section-head">
-      <p class="eyebrow" data-i18n="howEyebrow">01 / Launch</p>
-      <h2 data-i18n="howTitle">From install to a tuned frame in three steps.</h2>
-      <p class="section-lede" data-i18n="howLede">The app passes the required launch option to Steam automatically. There is no need to edit the game's properties manually.</p>
+      <p class="eyebrow" data-i18n="howEyebrow">01 / Getting started</p>
+      <h2 data-i18n="howTitle">Three tabs, three honest risk levels.</h2>
+      <p class="section-lede" data-i18n="howLede">Filters and Kills need no DLL and no injection. Only Effects uses a DLL inside CS2, and it is marked with an amber dot and off by default. The app never launches CS2 or injects into it.</p>
     </header>
 
     <ol class="steps">
@@ -99,15 +99,15 @@
       <li>
         <span class="step-num mono">02</span>
         <div>
-          <h3 data-i18n="step2Title">Launch CS2 from the app</h3>
-          <p data-i18n-html="step2Text">The <strong>Launch CS2</strong> button opens the game through Steam with <code>-allow_third_party_software</code>. The hook attaches automatically.</p>
+          <h3 data-i18n="step2Title">Filters and Kills — no DLL</h3>
+          <p data-i18n="step2Text">Filters adjust the display gamma curve and, on NVIDIA, saturation and vibrance; the whole screen changes, not just CS2. Kills reads official CS2 GSI events on localhost. Neither needs a DLL, injection or launch options.</p>
         </div>
       </li>
       <li>
         <span class="step-num mono">03</span>
         <div>
-          <h3 data-i18n="step3Title">Tune the frame</h3>
-          <p data-i18n="step3Text">Move the sliders and watch the preview. Save a good setup as a preset. F8 turns the filters on and off.</p>
+          <h3 data-i18n="step3Title">Effects — DLL inside CS2</h3>
+          <p data-i18n-html="step3Text">Eleven joke modes run through <code>CS2FiltersHook.dll</code> inside CS2 and only in a match. The app itself has no launch or inject code: the hook is loaded separately, and CS2 needs <code>-allow_third_party_software</code> — outside Trusted Mode, a small ban risk.</p>
         </div>
       </li>
     </ol>
@@ -116,49 +116,49 @@
   <section id="adjust" class="section wrap split">
     <div class="split-copy">
       <p class="eyebrow" data-i18n="adjEyebrow">02 / Filters</p>
-      <h2 data-i18n="adjTitle">Nine parameters. One honest preview.</h2>
-      <p data-i18n="adjText">Brightness, contrast, saturation, exposure, vibrance, gamma, temperature, tint and sharpness are applied to every game frame in real time. The preview shows the same frame before and after — no examples from someone else's settings.</p>
+      <h2 data-i18n="adjTitle">The whole screen, not just CS2 — with no DLL.</h2>
+      <p data-i18n="adjText">Six gamma and color sliders build a display gamma ramp; saturation and vibrance go through NVIDIA's NVAPI DVC and need an NVIDIA GPU. There is no sharpness — it changes the game frame and requires a DLL. Each slider resets on its own or all at once, and the original gamma and NVIDIA level return when Filters is switched off or the app exits.</p>
 
       <dl class="param-list">
         <div><dt data-i18n="paramBrightness">Brightness</dt><dd class="mono">−100…+100</dd></div>
         <div><dt data-i18n="paramContrast">Contrast</dt><dd class="mono">50…150 %</dd></div>
-        <div><dt data-i18n="paramSaturation">Saturation</dt><dd class="mono">0…200 %</dd></div>
         <div><dt data-i18n="paramExposure">Exposure</dt><dd class="mono">50…150 %</dd></div>
-        <div><dt data-i18n="paramVibrance">Vibrance</dt><dd class="mono">0…100</dd></div>
         <div><dt data-i18n="paramGamma">Gamma</dt><dd class="mono">60…180 %</dd></div>
         <div><dt data-i18n="paramTemperature">Temperature</dt><dd class="mono">−100…+100</dd></div>
         <div><dt data-i18n="paramTint">Tint</dt><dd class="mono">−100…+100</dd></div>
-        <div><dt data-i18n="paramSharpness">Sharpness</dt><dd class="mono">0…100</dd></div>
+        <div><dt data-i18n="paramSaturation">Saturation</dt><dd class="mono">0…200 %</dd></div>
+        <div><dt data-i18n="paramVibrance">Vibrance</dt><dd class="mono">0…100</dd></div>
       </dl>
     </div>
 
     <aside class="spec-card" aria-label="Technical details" data-i18n-aria-label="specAria">
       <p class="mono spec-title" data-i18n="specTitle">What's inside</p>
       <ul>
-        <li><span data-i18n="specProcessing">Processing</span><strong>DXGI Present-hook</strong></li>
-        <li><span data-i18n="specEngine">Engine</span><strong>Direct3D 11</strong></li>
+        <li><span data-i18n="specGamma">Gamma &amp; color</span><strong data-i18n="specGammaValue">Display gamma ramp</strong></li>
+        <li><span data-i18n="specVibrance">Saturation &amp; vibrance</span><strong data-i18n="specVibranceValue">NVIDIA NVAPI DVC</strong></li>
+        <li><span data-i18n="specDll">In-game DLL</span><strong data-i18n="specValueNone">None</strong></li>
         <li><span data-i18n="specDeps">Dependencies</span><strong data-i18n="specValueNone">None</strong></li>
-        <li><span data-i18n="specResolution">Resolution</span><strong data-i18n="specValueAny">Any</strong></li>
         <li><span data-i18n="specRights">Rights</span><strong data-i18n="specValueUser">User</strong></li>
-        <li><span data-i18n="specHotkey">Hotkey</span><strong class="mono">F8</strong></li>
+        <li><span data-i18n="specHotkey">Hotkey</span><strong class="mono">—</strong></li>
       </ul>
-      <p class="spec-note" data-i18n="specNote">The filter does not read or modify game memory: it only works on the finished frame at presentation.</p>
+      <p class="spec-note" data-i18n="specNote">The Filters tab never touches CS2 or its memory: it changes the display gamma curve and the NVIDIA digital vibrance level, and restores the originals on exit.</p>
     </aside>
   </section>
 
   <section id="effects" class="section wrap">
     <header class="section-head">
       <p class="eyebrow" data-i18n="effectsEyebrow">03 / Effects</p>
-      <h2 data-i18n="effectsTitle">Joke effects — off by default.</h2>
-      <p class="section-lede" data-i18n="effectsLede">The Effects tab holds optional meme modes that draw over the CS2 frame. They work only in a match, stay off until you enable them, and never replace the color filters.</p>
+      <h2 data-i18n="effectsTitle">Joke effects — off by default, honestly marked.</h2>
+      <p class="section-lede" data-i18n="effectsLede">The Effects tab holds eleven optional joke modes that draw over the CS2 frame through CS2FiltersHook.dll. They work only in a match, stay off until you turn on Effects mode, and carry an amber dot: a DLL inside CS2 means a small ban risk outside Trusted Mode. The app has no launch or inject code — without the hook loaded into the game, the rail shows Offline.</p>
     </header>
 
     <div class="tab-feature">
       <div class="tab-copy">
         <h3 data-i18n="effectsSub">How the tab works</h3>
-        <p data-i18n="effectsP1">Everything on the tab is opt-in. Turn on Effect mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. The “Shared rhythm” button in the header switches to one schedule for all enabled wave effects: N of any of them per T seconds, with a random kind on every event, while each effect keeps its own wave duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, and Cowboy reacts to your inventory through CS2 GSI.</p>
+        <p data-i18n="effectsP1">Everything on the tab is opt-in. Turn on Effects mode and choose only the modes you want; they run only in a match, so the menu and lobby stay clean. Each wave effect has its own schedule: “Effects per period” and “Period” make it fire a set number of times at random moments within the interval, and overlapping waves run simultaneously. The “Shared rhythm” button in the header switches to one schedule for all enabled wave effects: N of any of them per T seconds, with a random kind on every event, while each effect keeps its own wave duration. Blink and Stamina stay active on their own timers, Schizophrenia schedules its own cats and sounds, Cowboy reacts to your inventory through CS2 GSI, and Flash follows player.state.flashed — a whiteout while your eyes are blinded by a flashbang.</p>
         <p data-i18n="effectsP2">Two joke modes simulate standard Windows input: Stamina holds your walk key (Shift by default) when the bar runs out, and Epilepsy moves the mouse to shake the crosshair. Both make the game harder, never easier, and F9 or “Stop everything” ends all effects and releases Shift immediately.</p>
-        <p class="tab-note" data-i18n="effectsP3">Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.</p>
+        <p data-i18n="effectsP3">Epilepsy no longer fires. Since version 1.6.24 there are no synthetic left-click presses, no input injection into game modules and no window messages — only the frame shake and crosshair jitter.</p>
+        <p class="tab-note" data-i18n-html="effectsP4">Risk note: Effects run through <code>CS2FiltersHook.dll</code> inside CS2. Third-party DLLs require launching the game with <code>-allow_third_party_software</code>, which turns off Trusted Mode — a small ban risk. The app neither launches CS2 nor injects the DLL.</p>
       </div>
       <figure class="shot tab-shot">
         <div class="frame-bar">
@@ -167,7 +167,7 @@
           <span class="mono muted frame-spec"><span data-i18n="navEffects">Effects</span> · 1250 × 875 PX</span>
         </div>
         <div class="shot-frame">
-          <img src="assets/effects.png" data-src-en="assets/effects.png" data-src-ru="assets/effects-ru.png" width="1250" height="875" alt="CS2 Filters window, Effects tab: cards for ten effects with toggles and per-effect settings" data-i18n-alt="effectsAlt">
+          <img src="assets/effects.png" data-src-en="assets/effects.png" data-src-ru="assets/effects-ru.png" width="1250" height="875" alt="CS2 Filters window, Effects tab: eleven effect cards, including Flash, with toggles and per-effect settings" data-i18n-alt="effectsAlt">
         </div>
         <figcaption>
           <span data-i18n="effectsCap">Actual app interface — Effects tab</span>
@@ -187,14 +187,15 @@
       <div><dt data-i18n="eff8Name">Dementia</dt><dd data-i18n="eff8Text">Records a few seconds of gameplay and replays them full-screen.</dd></div>
       <div><dt data-i18n="eff9Name">Slow motion</dt><dd data-i18n="eff9Text">Stutters the frame around 9 fps with a slow zoom and darkened edges.</dd></div>
       <div><dt data-i18n="eff10Name">Cowboy</dt><dd data-i18n="eff10Text">With only an R8 and shotguns, a hat, a wheat stalk and a song appear via GSI.</dd></div>
+      <div><dt data-i18n="eff11Name">Flash</dt><dd data-i18n="eff11Text">Whiteout while your eyes are flashed by a flashbang, driven by CS2 GSI; fades as your sight returns.</dd></div>
     </dl>
   </section>
 
   <section id="kills" class="section wrap">
     <header class="section-head">
       <p class="eyebrow" data-i18n="killsEyebrow">04 / Kills</p>
-      <h2 data-i18n="killsTitle">Kill flash and sounds from official GSI.</h2>
-      <p class="section-lede" data-i18n="killsLede">The Kills tab is a separate app module. It reads no game memory and needs no extra injection: it listens to the official CS2 Game State Integration feed on localhost.</p>
+      <h2 data-i18n="killsTitle">Kill flash and sounds via official GSI — no DLL.</h2>
+      <p class="section-lede" data-i18n="killsLede">The Kills tab is a separate, safe app module: no DLL in the game, no injection, no game memory reading. It listens to the official CS2 Game State Integration feed on localhost and reacts only to your own kills.</p>
     </header>
 
     <div class="tab-feature is-reverse">
@@ -202,7 +203,7 @@
         <h3 data-i18n="killsSub">What's on the tab</h3>
         <ul class="check-list">
           <li data-i18n="killPoint1">Kills only: events are matched to your SteamID (or taken from the GSI provider) and detected by growing round_kills / match_stats.kills counters. A new round resets the streak.</li>
-          <li data-i18n="killPoint2">Flash: separate colours for a regular kill and a headshot, intensity, a 550 ms ease-out fade and an optional vignette. The colour picker offers a saturation/brightness square, a hue strip and quick swatches; changes apply live and Esc cancels.</li>
+          <li data-i18n="killPoint2">Flash: separate colours for a regular kill and a headshot, saved in settings, plus intensity, a 550 ms ease-out fade and an optional vignette. The colour picker offers a saturation/brightness square, a hue strip and quick swatches; changes apply live and Esc cancels.</li>
           <li data-i18n="killPoint3">Sounds: every kill plays its own sound, and 3-, 4- and 5-kill streaks add theirs. Each of the four has a toggle and volume; the 4th kill replaces the 3rd streak sound, the 5th replaces the 4th, and from the 6th only the per-kill sound remains.</li>
           <li data-i18n="killPoint4">Setup: the app writes the standard GSI config into CS2's cfg folder automatically and listens on localhost. Settings apply instantly; after the config is created or its port changes, CS2 needs a restart.</li>
         </ul>
@@ -215,7 +216,7 @@
           <span class="mono muted frame-spec"><span data-i18n="navKills">Kills</span> · 1250 × 875 PX</span>
         </div>
         <div class="shot-frame">
-          <img src="assets/kills.png" data-src-en="assets/kills.png" data-src-ru="assets/kills-ru.png" width="1250" height="875" alt="CS2 Filters window, Kills tab: flash colour fields, sound toggles with volume and GSI connection status" data-i18n-alt="killsAlt">
+          <img src="assets/kills.png" data-src-en="assets/kills.png" data-src-ru="assets/kills-ru.png" width="1250" height="875" alt="CS2 Filters window, Kills tab: flash colour fields, sound toggles with volume and the GSI event feed" data-i18n-alt="killsAlt">
         </div>
         <figcaption>
           <span data-i18n="killsCap">Actual app interface — Kills tab</span>
@@ -236,20 +237,20 @@
 
     <div class="truth-list">
       <article>
-        <h3 data-i18n="fair1Title">Changes only the rendered picture</h3>
-        <p data-i18n="fair1Text">Color correction is applied to the finished frame inside CS2. Your desktop, browser, messengers and screen recordings are untouched, and no GPU driver is installed.</p>
+        <h3 data-i18n="fair1Title">Honest about what changes</h3>
+        <p data-i18n="fair1Text">Filters change the whole screen — desktop, browser and game — through the display gamma curve and NVIDIA DVC, with no DLL, no injection and no driver install; the originals come back on exit. Kills works without touching the game. Effects changes only the rendered CS2 frame through CS2FiltersHook.dll, and the app never launches CS2 or injects it.</p>
       </article>
       <article>
         <h3 data-i18n="fair2Title">No enemy information</h3>
-        <p data-i18n="fair2Text">The app does not read or write CS2 memory and gives no wallhack, radar, player positions, health or bomb data. Kills and Cowboy use only the official GSI feed — your own stats, inventory and round phase.</p>
+        <p data-i18n="fair2Text">The app does not read or write CS2 memory and gives no wallhack, radar, player positions, health or bomb data. Kills, Cowboy and Flash use only the official GSI feed — your own stats, inventory, flash state and round phase.</p>
       </article>
       <article>
         <h3 data-i18n="fair3Title">No aimbot, triggerbot or auto-fire</h3>
         <p data-i18n="fair3Text">There is no aiming assistance, no recoil control and no firing for you. Your input is not intercepted or altered for aiming. The optional joke modes only hinder the player — Stamina holds Shift to walk, Epilepsy shakes the crosshair — and F9 stops them instantly.</p>
       </article>
       <article>
-        <h3 data-i18n="fair4Title">Launches CS2 outside Trusted Mode</h3>
-        <p data-i18n="fair4Text">Third-party DLLs require the launch option, and anti-cheat works differently outside Trusted Mode. The decision remains with the user; there are no bypass promises and no ban immunity.</p>
+        <h3 data-i18n="fair4Title">DLL only on Effects — outside Trusted Mode</h3>
+        <p data-i18n-html="fair4Text">Filters and Kills need no DLL, injection or launch options. Effects runs through <code>CS2FiltersHook.dll</code> inside CS2: the game only accepts third-party DLLs with <code>-allow_third_party_software</code>, which turns off Trusted Mode. Anti-cheat works differently there — a small ban risk. The app itself has no launch or inject code; loading the hook is your choice, with no bypass promises.</p>
       </article>
       <article>
         <h3 data-i18n="fair5Title">Does not hide from the system</h3>
@@ -266,17 +267,28 @@
     <div class="updates-copy">
       <p class="eyebrow" data-i18n="updEyebrow">06 / Updates</p>
       <h2 data-i18n="updTitle">New versions arrive inside the app.</h2>
-      <p data-i18n="updText">On startup CS2 Filters quietly checks the update feed. If a newer version exists, a line appears at the bottom of the left rail: download, SHA-256 verification and installation are launched from the app. Settings and presets stay in place.</p>
+      <p data-i18n="updText">On startup CS2 Filters quietly checks the update feed. If a newer version exists, a line appears at the bottom of the left rail: download, SHA-256 verification and installation are launched from the app. Settings stay in place.</p>
 
       <div class="version-block">
         <p class="mono version-label" data-i18n="verLabel">Current version</p>
-        <p class="version-number mono">1.7.4</p>
-        <p class="version-date" data-i18n="verDate">December 17, 2026</p>
+        <p class="version-number mono">1.7.5</p>
+        <p class="version-date" data-i18n="verDate">December 20, 2026</p>
       </div>
     </div>
 
     <div class="changelog">
       <div class="changelog-head is-current">
+        <span class="mono">1.7.5</span>
+        <span class="mono muted">20.12.2026</span>
+      </div>
+      <ul data-i18n-list="cl-1.7.5">
+        <li>New Filters tab: whole-screen color correction without a DLL or injection. Six gamma and color sliders — brightness, contrast, exposure, gamma, temperature and tint — use the display gamma ramp; saturation and vibrance use NVIDIA NVAPI DVC (an NVIDIA GPU is required). Reset one slider or all at once; the original gamma and NVIDIA level return when Filters is turned off or the app exits.</li>
+        <li>Filters is honest about its scope: the whole screen changes — desktop, browser and game — and HDR, advanced color or exclusive fullscreen may block the gamma ramp. There is no sharpness and no in-frame filter anymore: the old preview, presets, F8 hotkey and Launch CS2 controls were removed.</li>
+        <li>Kills is now clearly marked safe: flash and sounds come only from official CS2 GSI, with no DLL in the game and no injection. Regular-kill and headshot flash colors are saved in settings and restored on the next launch.</li>
+        <li>Effects: new Flash effect — a whiteout while your eyes are flashed, driven by CS2 GSI <code>player.state.flashed</code> and drawn on top of other effects. Eleven joke effects in total, still off by default.</li>
+        <li>Only Effects keeps the amber risk dot: it runs through <code>CS2FiltersHook.dll</code> inside CS2, which requires launching the game with <code>-allow_third_party_software</code> outside Trusted Mode. The app itself has no launch or inject code, and the help window now explains all three tabs.</li>
+      </ul>
+      <div class="changelog-head is-prev">
         <span class="mono">1.7.4</span>
         <span class="mono muted">17.12.2026</span>
       </div>
@@ -622,7 +634,7 @@
     <div class="faq">
       <details>
         <summary data-i18n="faq1Q">Is this a cheat?</summary>
-        <p data-i18n="faq1A">No. CS2 Filters is not a cheat: it does not read or write CS2 memory, does not show enemy positions or extra game information, does not aim, shoot or control recoil for you, and does not change game logic. Color correction is applied to the finished frame, and the optional joke effects give no gameplay advantage. It does use a third-party DLL, so CS2 has to be launched outside Trusted Mode.</p>
+        <p data-i18n="faq1A">No. CS2 Filters is not a cheat: it does not read or write CS2 memory, does not show enemy positions or extra game information, does not aim, shoot or control recoil for you, and does not change game logic. Filters change the display's gamma curve and NVIDIA level, Kills reacts to official CS2 GSI events, and the optional joke effects give no gameplay advantage. Only Effects uses a third-party DLL inside CS2; Filters and Kills need no DLL in the game.</p>
       </details>
       <details>
         <summary data-i18n="faq2Q">Does Epilepsy still fire automatically?</summary>
@@ -630,27 +642,27 @@
       </details>
       <details>
         <summary data-i18n="faq3Q">What does the Effects tab do?</summary>
-        <p data-i18n="faq3A">It holds ten optional joke modes: Schizophrenia (random sounds and cats), Blink, Stamina, Acid trip, Drunk camera, Pixel art, Epilepsy, Dementia, Slow motion and Cowboy. They are off by default, work only in a match, have individual settings, and F9 stops all of them at once. Stamina and Epilepsy simulate input (Shift or mouse movement) only to make the game harder for the player, never to help.</p>
+        <p data-i18n="faq3A">It holds eleven optional joke modes: Schizophrenia (random sounds and cats), Blink, Stamina, Acid trip, Drunk camera, Pixel art, Epilepsy, Dementia, Slow motion, Cowboy and Flash (whiteout while blinded by a flashbang, via GSI). They are off by default, work only in a match, have individual settings, and F9 stops all of them at once. Stamina and Epilepsy simulate input (Shift or mouse movement) only to make the game harder for the player, never to help.</p>
       </details>
       <details>
         <summary data-i18n="faq4Q">Do I need administrator rights?</summary>
         <p data-i18n-html="faq4A">No. Installation goes into your user profile: <code>%LOCALAPPDATA%\Programs\CS2Filters</code>. Settings are stored in <code>%APPDATA%\CS2Filters</code>.</p>
       </details>
       <details>
-        <summary data-i18n="faq5Q">Why launch CS2 through the app?</summary>
-        <p data-i18n-html="faq5A">CS2 blocks third-party DLLs in Trusted Mode. The Launch CS2 button passes the <code>-allow_third_party_software</code> option to Steam, so you do not have to attach the app manually to a running game. If the game is already open, click Connect: after the Trusted Mode error the button changes to Restart CS2.</p>
+        <summary data-i18n="faq5Q">Does the app launch CS2 or inject the DLL?</summary>
+        <p data-i18n-html="faq5A">No. The app has no launch or inject code. Filters works through the display gamma ramp and NVIDIA DVC, Kills listens to CS2 GSI on localhost, and neither needs a launch option. Effects is the only part that needs <code>CS2FiltersHook.dll</code> loaded inside CS2, which requires starting the game with <code>-allow_third_party_software</code> outside Trusted Mode; while the hook is not loaded, the Effects rail shows Offline.</p>
       </details>
       <details>
         <summary data-i18n="faq6Q">Does it work in fullscreen?</summary>
-        <p data-i18n="faq6A">The filter yes: it is applied inside the game process to the finished frame, so no separate window or windowed mode is needed. The kill flash overlay is the exception: it is a separate window and works only in CS2's Fullscreen Windowed mode.</p>
+        <p data-i18n="faq6A">Each tab behaves differently. Filters relies on the display gamma ramp, which HDR, advanced color and exclusive fullscreen may block — the rail shows Blocked when that happens. Kills' flash is a separate transparent window, so it works only in CS2's Fullscreen Windowed mode. Effects draws inside the game frame at presentation, so display mode does not matter there.</p>
       </details>
       <details>
         <summary data-i18n="faq7Q">What does the Kills tab do?</summary>
-        <p data-i18n="faq7A">It shows a screen flash and plays sounds for your kills using official CS2 GSI — no game-memory reading. Regular-kill and headshot colours are chosen in a picker with a saturation/brightness square, hue strip and quick palette; intensity, fade, vignette, SteamID and the volume of each of the four sounds are configured in the window and apply live. The flash is a separate transparent window, so it works only in Fullscreen Windowed mode; sounds do not depend on display mode.</p>
+        <p data-i18n="faq7A">It shows a screen flash and plays sounds for your kills using official CS2 GSI — no game-memory reading, no DLL in the game and no injection. Regular-kill and headshot colours are picked in a window with a saturation/brightness square, hue strip and quick palette and saved in settings; intensity, fade, vignette, SteamID and the volume of each of the four sounds apply live. The flash is a separate transparent window, so it works only in Fullscreen Windowed mode; sounds do not depend on display mode.</p>
       </details>
       <details>
         <summary data-i18n="faq8Q">What happens to settings on update?</summary>
-        <p data-i18n="faq8A">Settings and custom presets stay in your profile. The installer replaces only the app files and restarts the app.</p>
+        <p data-i18n="faq8A">Settings stay in your profile. The installer replaces only the app files and restarts the app.</p>
       </details>
       <details>
         <summary data-i18n="faq9Q">What network requests does the app make?</summary>
@@ -658,7 +670,7 @@
       </details>
       <details>
         <summary data-i18n="faq10Q">How do I uninstall CS2 Filters?</summary>
-        <p data-i18n-html="faq10A">Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings and presets or erase them along with the app.</p>
+        <p data-i18n-html="faq10A">Through Settings → Apps or the <code>Uninstall.exe</code> file in the install folder. During removal you can keep settings or erase them along with the app.</p>
       </details>
     </div>
   </section>
@@ -666,12 +678,12 @@
   <section class="download-band wrap">
     <div>
       <p class="eyebrow">Windows 10/11 · x64</p>
-      <h2 data-i18n="bandTitle">Install it and try it on your own frame.</h2>
-      <p data-i18n="bandText">Installer v1.7.4. No .NET, no drivers, no administrator rights.</p>
+      <h2 data-i18n="bandTitle">Install it and try all three tabs.</h2>
+      <p data-i18n="bandText">Installer v1.7.5. No .NET, no drivers, no administrator rights.</p>
     </div>
     <a class="btn btn-primary btn-download" href="assets/CS2FiltersSetup.exe" download>
       <span data-i18n="bandBtn">Download CS2 Filters</span>
-      <span class="btn-meta">Windows x64 · v1.7.4</span>
+      <span class="btn-meta">Windows x64 · v1.7.5</span>
     </a>
   </section>
 </main>
@@ -684,7 +696,7 @@
       </span>
       <span class="brand-name">CS2 Filters</span>
     </a>
-    <p class="mono muted">v1.7.4 · <a href="updates.json">updates.json</a></p>
+    <p class="mono muted">v1.7.5 · <a href="updates.json">updates.json</a></p>
   </div>
   <p class="fine" data-i18n="footerFine">CS2 Filters is not affiliated with Valve Corporation. Counter-Strike 2 is a trademark of Valve Corporation. CS2 Filters is not a cheat and does not promise to bypass anti-cheat or provide an in-game advantage.</p>
 </footer>
